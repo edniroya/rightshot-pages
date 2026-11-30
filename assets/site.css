@@ -183,6 +183,11 @@ section.wrap { margin-top: 128px; scroll-margin-top: 84px; }
 .price li { display: flex; gap: 10px; align-items: flex-start; }
 .price li svg { width: 15px; height: 15px; flex: none; margin-top: 3px; color: var(--ink); }
 .price .btn { margin-top: auto; align-self: flex-start; }
+.price .buy { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+.price .buy .btn { margin-top: 0; }
+.price .buy-note { font-size: 13px; line-height: 1.5; color: var(--muted); margin: 12px 0 0; }
+.price .buy-note a, .note-bar a { color: var(--peri); }
+.note-bar a { white-space: nowrap; }
 .price.pro { background: #fff; border: 1px solid var(--line); }
 .note-bar { max-width: 840px; margin: 14px auto 0; text-align: left; background: var(--card); border-radius: 16px; padding: 16px 22px; display: flex; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
 .note-bar svg { width: 18px; height: 18px; flex: none; }

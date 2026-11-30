@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | RightShot</title>
-<meta name="description" content="RightShot keeps your screenshots and recordings on your Mac. No account, no analytics, no RightShot server.">
+<meta name="description" content="RightShot keeps your screenshots and recordings on your Mac. No account, no analytics, no tracking.">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261120i">
+<link rel="stylesheet" href="assets/site.css?v=20261130a">
 </head>
 <body>
 <header class="nav">
@@ -23,9 +23,9 @@
 
 <main class="doc-page">
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: 28 November 2026 · Version 1.3</p>
+  <p class="meta">Last updated: 30 November 2026 · Version 1.4</p>
 
-  <div class="summary"><b>In one sentence:</b> RightShot keeps everything you capture on your Mac. There is no RightShot account, no analytics, no tracking and no RightShot server, so we never see your screenshots, recordings or anything in them.</div>
+  <div class="summary"><b>In short:</b> RightShot keeps everything you capture on your Mac. There is no RightShot account, no analytics and no tracking, and nothing you capture is ever sent to us, so we never see your screenshots, recordings or anything in them. If you buy Pro on this website, the companies that take your payment and send your licence key see what they need for that, as section 6 explains.</div>
 
   <h2>1. Who we are</h2>
   <p>RightShot is made by Edniroya Ltd ("we", "us"), registered in England and Wales, company number 09367944. Edniroya Ltd is the data controller for the little personal data described here. Contact us at <a href="mailto:hello@edniroya.com">hello@edniroya.com</a>.</p>
@@ -58,21 +58,38 @@
   <p><b>Feedback.</b> If you choose Send Feedback in the extension (version 0.5.1 and later) and press Send, we receive your message and the topic you pick, the email address you give (only if you give one, so we can reply), and, unless you untick it, your extension version, browser, operating system and whether RightShot for Mac is connected. Nothing else is sent: no pages, captures or browsing history. It reaches us by email through Formspree, the service that delivers it and keeps a copy for us. Like any web service, Formspree also sees your IP address when you send. We use your feedback only to answer you and improve RightShot. We keep it for up to two years, like support emails, then delete it, including the copy Formspree keeps.</p>
 
   <h2>6. Purchases</h2>
-  <p>The free trial and the RightShot Pro unlock are handled by Apple through the Mac App Store. Apple processes your payment and Apple Account under Apple's own privacy policy. RightShot only checks, on your Mac, whether your Apple Account has started the trial or bought Pro. Apple gives us sales reports that don't identify you.</p>
+  <p><b>From the Mac App Store.</b> The free trial and the RightShot Pro unlock are handled by Apple. Apple processes your payment and Apple Account under Apple's own privacy policy. RightShot only checks, on your Mac, whether your Apple Account has started the trial or bought Pro. Apple gives us sales reports that don't identify you.</p>
+  <p><b>On this website.</b> When you buy RightShot Pro here, your data goes to these companies, each only for its part:</p>
+  <table>
+    <tr><th>Who</th><th>What they get, and why</th></tr>
+    <tr><td>Stripe and Link (Sold through Link, LLC)</td><td>Your name, email address, billing country and postcode, card details and IP address, to take the payment, work out tax and prevent fraud. Link sells Pro to you as the merchant of record, and Stripe and Link use this data under their own privacy policies (<a href="https://stripe.com/privacy">Stripe</a>, <a href="https://link.com/privacy">Link</a>). Stripe shows us the sale, with your name, email address and country, so we can answer you and keep our accounts. We never see your full card number.</td></tr>
+    <tr><td>Our licence server, on Cloudflare</td><td>It makes your licence key and keeps a short note that your key email was sent, so one payment never sends two emails. It keeps a list of cancelled key ids, which are random codes, not your name or email. If you use the <a href="https://rightshot-licence.ednrs.workers.dev/recover">lost key page</a>, it keeps the email address you type for 10 minutes only, so the page can't be used to flood someone's inbox. Cloudflare, which runs the server, sees the IP address of every request.</td></tr>
+    <tr><td>Resend</td><td>Sends your licence key email from licence@edniroya.com, so it handles your email address and that message. We use its EU region, in Ireland.</td></tr>
+  </table>
+  <p>Your licence key itself holds the email address you bought with and the date you bought it. It is signed so it can't be forged, but it isn't encrypted, so anyone you give it to can read them.</p>
+  <p>We use this data to sell you Pro and keep your licence working, which is needed for the purchase. We keep sale records for as long as UK tax and company law requires, usually six years, then delete them. Some of these companies process data outside the UK, under the safeguards UK data protection law requires.</p>
 
-  <h2>7. This website</h2>
-  <p>This site is hosted on GitHub Pages and uses fonts from Google Fonts. Like any web host, GitHub and Google may log your IP address and browser details to deliver and protect their services. The site sets no cookies and runs no analytics.</p>
+  <h2>7. The version from this website</h2>
+  <p>The RightShot app you download from this website makes two small checks that the Mac App Store version doesn't:</p>
+  <ul>
+    <li><b>Cancelled keys,</b> about once a week. It downloads the signed list of cancelled licence keys from our licence server. It sends no key, email address or other personal data. The server sees your IP address, like any web request.</li>
+    <li><b>Updates,</b> about once a day. It reads <code>rightshot.edniroya.com/appcast.xml</code> to see if there is a new version. It sends no system profile; like any download, the request shows which version of RightShot is asking. GitHub, which hosts this website, sees your IP address.</li>
+  </ul>
+  <p>Everything else in this policy is the same for both versions.</p>
 
-  <h2>8. If you contact us</h2>
+  <h2>8. This website</h2>
+  <p>This site is hosted on GitHub Pages and uses fonts from Google Fonts. Like any web host, GitHub and Google may log your IP address and browser details to deliver and protect their services. The site sets no cookies and runs no analytics. The checkout page you reach from Buy Pro is run by Stripe, not us, and Stripe may set its own cookies there.</p>
+
+  <h2>9. If you contact us</h2>
   <p>If you email us, we use your email address and what you send only to reply and to fix the problem you report. We keep support emails for up to two years, then delete them. Never send us screenshots that contain anything you don't want us to see.</p>
 
-  <h2>9. Children</h2>
+  <h2>10. Children</h2>
   <p>RightShot is a general productivity app and doesn't knowingly collect personal data from anyone, including children.</p>
 
-  <h2>10. Your rights</h2>
-  <p>Under UK and EU data protection law you can ask us for a copy of personal data we hold about you, ask us to correct or delete it, or object to how we use it. In practice, the only data we could hold is a support email or feedback you send. Write to <a href="mailto:hello@edniroya.com">hello@edniroya.com</a>. You can also complain to the UK Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
+  <h2>11. Your rights</h2>
+  <p>Under UK and EU data protection law you can ask us for a copy of personal data we hold about you, ask us to correct or delete it, or object to how we use it. In practice, the only data we could hold is a support email or feedback you send, and, if you bought Pro on this website, the sale record and licence details described in section 6. For payment data that Stripe and Link hold, you can also ask them directly. Write to <a href="mailto:hello@edniroya.com">hello@edniroya.com</a>. You can also complain to the UK Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
 
-  <h2>11. Changes</h2>
+  <h2>12. Changes</h2>
   <p>If this policy changes, we'll update it here with a new date and version number. If a change affects what leaves your Mac, we'll say so in the app's release notes too.</p>
 </main>
 
@@ -80,7 +97,7 @@
   <div class="wrap">
     <a class="brand" href="./" style="font-size:15px"><img src="assets/icon-256.png" alt="" style="width:22px;height:22px">RightShot</a>
     <span>&copy; 2026 Edniroya Ltd</span>
-    <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="changelog.html">What's new</a><a href="support.html">Support</a><a href="mailto:hello@edniroya.com">hello@edniroya.com</a></nav>
+    <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="changelog.html">What's new</a><a href="support.html">Support</a><a href="mailto:hello@edniroya.com">hello@edniroya.com</a></nav>
   </div>
 </footer>
 <script src="assets/site.js?v=20261120e"></script>
