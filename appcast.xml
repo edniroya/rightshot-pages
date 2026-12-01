@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>RightShot</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Tue, 01 Dec 2026 12:38:13 +0900</pubDate>
+            <sparkle:version>52</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://rightshot.edniroya.com/download/RightShot-1.0-52.dmg" length="4788231" type="application/octet-stream" sparkle:edSignature="6jN+TPSLcxSZCG66AKJhLrK4Pci3yztuXuY6mcKFodJzmJJbNbMZ45H9dkJkLBkXIaiFjJXUTmZe2BQG+W43Cw=="/>
+        </item>
+    </channel>
+</rss>

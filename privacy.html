@@ -59,18 +59,18 @@
 
   <h2>6. Purchases</h2>
   <p><b>From the Mac App Store, when it's available there.</b> Apple will sell RightShot Pro there and handle your payment under Apple's own terms and privacy policy. Apple gives us sales reports that don't identify you.</p>
-  <p><b>On this website, once it's on sale.</b> When you buy RightShot Pro here, your data goes to these companies, each only for its part:</p>
+  <p><b>On this website.</b> When you buy RightShot Pro here, your data goes to these companies, each only for its part:</p>
   <table>
     <tr><th>Who</th><th>What they get, and why</th></tr>
     <tr><td>Stripe and its reseller, shown as Link or Onelink depending on your country</td><td>Your name, email address, billing country and postcode, card details and IP address, to take the payment, work out tax and prevent fraud. The reseller sells Pro to you as the merchant of record, and Stripe and the reseller use this data under their own privacy policies (<a href="https://stripe.com/privacy">Stripe</a>, <a href="https://link.com/privacy">Link</a>, <a href="https://onelink.com/gb/privacy">Onelink</a>). Stripe shows us the sale, with your name, email address and country, so we can answer you and keep our accounts. We never see your full card number.</td></tr>
-    <tr><td>Our licence server, on Cloudflare</td><td>It makes your licence key and keeps a short note that your key email was sent, so one payment never sends two emails. It keeps a list of cancelled key ids, which are random codes, not your name or email. If you use the lost key page, it keeps the email address you type for 10 minutes only, so the page can't be used to flood someone's inbox. Cloudflare, which runs the server, sees the IP address of every request.</td></tr>
+    <tr><td>Our licence server, on Cloudflare</td><td>It makes your licence key and keeps a short note that your key email was sent, so one payment never sends two emails. It keeps a list of cancelled key ids, which are random codes, not your name or email. If you use the <a href="https://rightshot-licence.ednrs.workers.dev/recover">lost key page</a>, it keeps the email address you type for 10 minutes only, so the page can't be used to flood someone's inbox. Cloudflare, which runs the server, sees the IP address of every request.</td></tr>
     <tr><td>Resend</td><td>Sends your licence key email from licence@edniroya.com, so it handles your email address and that message. We use its EU region, in Ireland.</td></tr>
   </table>
   <p>Your licence key itself holds the email address you bought with and the date you bought it. It is signed so it can't be forged, but it isn't encrypted, so anyone you give it to can read them.</p>
   <p>We use this data to sell you Pro and keep your licence working, which is needed for the purchase. We keep sale records for six years, as UK tax and company law requires, then delete them. Some of these companies process data outside the UK, under the safeguards UK data protection law requires.</p>
 
   <h2>7. The version from this website</h2>
-  <p>Once it's available, the RightShot app you download from this website makes two small checks that the Mac App Store version won't:</p>
+  <p>The RightShot app you download from this website makes two small checks that the Mac App Store version won't:</p>
   <ul>
     <li><b>Cancelled keys,</b> about once a week. It downloads the signed list of cancelled licence keys from our licence server. It sends no key, email address or other personal data. The server sees your IP address, like any web request.</li>
     <li><b>Updates,</b> about once a day. It reads <code>rightshot.edniroya.com/appcast.xml</code> to see if there is a new version. It sends no system profile; like any download, the request shows which version of RightShot is asking. GitHub, which hosts this website, sees your IP address.</li>
@@ -78,7 +78,7 @@
   <p>Everything else in this policy is the same for both versions.</p>
 
   <h2>8. This website</h2>
-  <p>This site is hosted on GitHub Pages and uses fonts from Google Fonts. Like any web host, GitHub and Google may log your IP address and browser details to deliver and protect their services. The site sets no cookies and runs no analytics. When Pro is on sale here, its checkout page will be run by Stripe, not us, and Stripe may set its own cookies there.</p>
+  <p>This site is hosted on GitHub Pages and uses fonts from Google Fonts. Like any web host, GitHub and Google may log your IP address and browser details to deliver and protect their services. The site sets no cookies and runs no analytics. The checkout page you reach from Buy Pro is run by Stripe, not us, and Stripe may set its own cookies there.</p>
 
   <h2>9. If you contact us</h2>
   <p>If you email us, we use your email address and what you send only to reply and to fix the problem you report. We keep support emails for up to two years, then delete them. Never send us screenshots that contain anything you don't want us to see.</p>
