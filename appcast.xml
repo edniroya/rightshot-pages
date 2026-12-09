@@ -3,6 +3,17 @@
     <channel>
         <title>RightShot</title>
         <item>
+            <title>1.1</title>
+            <pubDate>Wed, 09 Dec 2026 20:32:26 +0900</pubDate>
+            <sparkle:version>58</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://rightshot.edniroya.com/download/RightShot-1.1-58.dmg" length="5828299" type="application/octet-stream" sparkle:edSignature="c0LmTFksfHQpmdXwdYXuw1FLH2ZWYIi/UcZtwJxgR2lSqH2FQC6TwQO8nComw/qQetNWXEGtYyzNhXct5FsUBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://rightshot.edniroya.com/download/RightShot58-52.delta" sparkle:deltaFrom="52" length="1622770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U7whhE90hl+vpr7NfsCMpIW9sKj8Uj/AlvoNsyDp0lLjOTcoXyyGsa4Ct+mIF7GC2Pwd6IM1ZjnxuvTFIJeoCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0</title>
             <pubDate>Tue, 01 Dec 2026 12:38:13 +0900</pubDate>
             <sparkle:version>52</sparkle:version>
