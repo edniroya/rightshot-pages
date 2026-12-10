@@ -24,7 +24,7 @@
 
 <main class="doc-page">
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: 8 December 2026 · Version 1.6</p>
+  <p class="meta">Last updated: 9 December 2026 · Version 1.7</p>
 
   <div class="summary"><b>In short:</b> RightShot keeps everything you capture on your Mac. There is no RightShot account, no analytics and no tracking, and nothing you capture is ever sent to us, so we never see your screenshots, recordings or anything in them. If you buy Pro on this website, the companies that take your payment and send your licence key see what they need for that, as section 6 explains.</div>
 
@@ -34,7 +34,8 @@
   <h2>2. What stays on your Mac</h2>
   <p>Everything RightShot makes or reads stays on your Mac, in places you control:</p>
   <ul>
-    <li>Screenshots, recordings, GIFs, Studio images and guides you save.</li>
+    <li>Screenshots, recordings, GIFs, Studio images and guides you save, and caption (.srt) files you export.</li>
+    <li>What Recording Studio keeps beside a recording so you can edit it later: your camera video, deleted once it is over 30 days old the next time you record with the camera, where the pointer moved and clicked, and from version 1.1 your captions and markup.</li>
     <li>What RightShot puts on your clipboard.</li>
     <li>Your settings, such as your Auto-Save folder, recording options and the apps where right-drag is left alone.</li>
     <li>Access to folders you pick for saving, which macOS keeps so RightShot can save there again.</li>
@@ -42,15 +43,18 @@
   <p>We have no copy of any of it. If you delete a file or uninstall RightShot, we cannot recover anything for you.</p>
 
   <h2>3. Processing done on your Mac</h2>
-  <p><b>Copy Text</b> reads text in a capture, and <b>Auto Redact</b> looks for faces, email addresses, phone numbers, account or card numbers and sort codes. Both use the text and face recognition built into macOS and run entirely on your Mac. Nothing is uploaded, and the results are not stored anywhere except the capture you choose to keep.</p>
+  <p><b>Copy Text</b> reads text in a capture, and <b>Auto Redact</b> looks for faces, email addresses, phone numbers, account or card numbers and sort codes. Both use the text and face recognition built into macOS and run entirely on your Mac. Nothing is uploaded, and the results are not stored anywhere except the capture you choose to keep. From version 1.1, Auto Redact in Recording Studio reads a video the same way, on your Mac.</p>
+  <p><b>Captions</b> (from version 1.1) turn the speech in a recording into text only when you tick Show captions in Recording Studio. They use Apple's speech recognition on your Mac, and RightShot never sends your sound or the words anywhere. The first time you use a language, macOS may download that language's speech model from Apple, as it does for dictation. The captions are kept on your Mac in RightShot's own folder, and in the .srt file if you export one.</p>
+  <p><b>Window names</b> (from version 1.1) are read only when you turn on Name captures from the window in Settings, Saving. RightShot then reads the app name and window title that macOS already lists for the window under your capture, and uses them only for the file name on your Mac. They are never sent anywhere. A title with an email address or account number isn't used, and neither is the title of a capture you redact or blur. The setting is off at first.</p>
 
   <h2>4. Permissions RightShot asks for</h2>
   <table>
     <tr><th>Permission</th><th>Why</th></tr>
     <tr><td>Screen and System Audio Recording</td><td>To capture what's on screen, and to record the screen and system audio when you choose to.</td></tr>
     <tr><td>Accessibility</td><td>To tell a right-drag apart from a normal right-click, so capture can start from the right mouse button. RightShot doesn't read or control other apps' content with it.</td></tr>
-    <tr><td>Microphone</td><td>Only when you turn on Microphone for recordings.</td></tr>
-    <tr><td>Camera</td><td>Only when you turn on Camera for recordings (Pro), to show you in a corner of the video. The camera video is kept on your Mac, in RightShot's own folder, so Recording Studio can place it, and is never sent anywhere.</td></tr>
+    <tr><td>Microphone</td><td>Only while you record with Microphone turned on. The sound goes into your recording on your Mac and is never sent anywhere.</td></tr>
+    <tr><td>Camera</td><td>Only while you record with Camera turned on (Pro), to show you in a corner of the video. The camera is off at all other times. The camera video stays on your Mac, in RightShot's own folder so Recording Studio can place it, and from version 1.1 it is also drawn into the saved recording. It is never sent anywhere.</td></tr>
+    <tr><td>Speech Recognition</td><td>From version 1.1, only when you turn on Show captions in Recording Studio, to write what is said as captions. It runs on your Mac, and the sound is never sent anywhere.</td></tr>
     <tr><td>Folders you choose</td><td>To save captures to the folder you pick. Pictures/RightShot is the default.</td></tr>
   </table>
   <p>You can turn any of these off in System Settings at any time.</p>
@@ -72,11 +76,12 @@
   <p>We use this data to sell you Pro and keep your licence working, which is needed for the purchase. We keep sale records for six years, as UK tax and company law requires, then delete them. Some of these companies process data outside the UK, under the safeguards UK data protection law requires.</p>
 
   <h2>7. The version from this website</h2>
-  <p>The RightShot app you download from this website makes two small checks that the Mac App Store version won't:</p>
+  <p>The RightShot app you download from this website makes two small checks:</p>
   <ul>
     <li><b>Cancelled keys,</b> about once a week. It downloads the signed list of cancelled licence keys from our licence server. It sends no key, email address or other personal data. The server sees your IP address, like any web request.</li>
     <li><b>Updates,</b> about once a day. It reads <code>rightshot.edniroya.com/appcast.xml</code> to see if there is a new version. It sends no system profile; like any download, the request shows which version of RightShot is asking. GitHub, which hosts this website, sees your IP address.</li>
   </ul>
+  <p>Apart from these two checks, RightShot makes no internet requests of its own. The Mac App Store version, when it's available, has no update check; buying, restoring and checking your purchases, and rating it, go through Apple. From version 1.1, only if you unlock it with a licence key from this website does it make the same weekly check for cancelled keys. Links you choose, such as Help or the privacy policy, open in your browser.</p>
   <p>Everything else in this policy is the same for both versions.</p>
 
   <h2>8. This website</h2>
