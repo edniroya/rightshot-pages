@@ -26,7 +26,7 @@
   <h1>Allowing RightShot on macOS 27.3</h1>
   <p class="meta">For macOS 27.3 and later.</p>
 
-  <div class="summary"><b>In short:</b> from macOS 27.3, the permission right-drag needs is called System &amp; App Protection Override. macOS shows the same broad warning for every app that asks for it. RightShot uses it to tell a right-drag from a right-click, to let Esc cancel a recording's countdown, and for Auto-Scroll Area. It doesn't read other apps' windows or text.</div>
+  <div class="summary"><b>In short:</b> from macOS 27.3, the permission right-drag needs is called System &amp; App Protection Override. macOS shows the same broad warning for every app that asks for it. RightShot uses it to tell a right-drag from a right-click, for Scrolling Capture and Auto-Scroll Area, and to let Esc cancel a recording's countdown. It doesn't read other apps' windows or text.</div>
 
   <h2>1. Why macOS shows this warning</h2>
   <p>This permission used to be called Accessibility, and on macOS 27.0 to 27.2 it was called Device Control and Data Access. In macOS 27.3, Apple renamed it System &amp; App Protection Override, in Privacy &amp; Security. The Accessibility list now only shows apps with an Accessibility designation, such as screen readers.</p>
@@ -34,9 +34,10 @@
   <p>Apple puts every app that needs this access into the same permission, so the sheet lists everything any of those apps could do, such as "Read, Change, Delete and Export All Your Data" and "Read and Monitor Everything". You see the same list whichever app you allow. It describes the permission, not what RightShot does with it.</p>
 
   <h2>2. What RightShot uses it for</h2>
-  <p>RightShot uses it for three things:</p>
+  <p>RightShot uses it for four things:</p>
   <ul>
-    <li><b>Right-drag.</b> RightShot listens to the right mouse button only: press, drag and release. A plain right-click goes straight back to the app you're in, so its menu still opens. From each right-button event it reads only where the pointer is and which modifier keys are held, for the Start right-drag key setting.</li>
+    <li><b>Right-drag.</b> RightShot listens to the right mouse button only: press, drag and release. A plain right-click is passed on to the app you're in when you let go, so its menu still opens. From each right-button event it reads only where the pointer is and which modifier keys are held, for the Start right-drag key setting.</li>
+    <li><b>Scrolling Capture (Pro).</b> Only while you capture a scrolling area, RightShot listens to scrolling, and nothing else. It may slow your scrolling, so each step can be stitched into the tall screenshot, and it passes every scroll on to the app. It stops listening when the capture ends.</li>
     <li><b>Cancelling a recording.</b> During the 3-second countdown before a recording, RightShot watches for Esc so you can cancel. It acts on no other key, keeps nothing, and stops watching as soon as the recording starts or is cancelled.</li>
     <li><b>Auto-Scroll Area (Pro).</b> While an Auto-Scroll capture you started is running, RightShot scrolls the area you chose. To stop when you take over, it checks how long ago you last pressed a key, clicked, moved the pointer or scrolled, never which key.</li>
   </ul>
@@ -62,7 +63,7 @@
   </ol>
 
   <h2>4. If you choose Choose Apps</h2>
-  <p>Choose Apps lets you pick which apps RightShot may control, with Always or Ask First for each one. RightShot listens to the right mouse button across your whole screen, and we haven't yet confirmed how right-drag behaves when it's limited to chosen apps, so RightShot's own screen asks for Override System Protections. If right-drag doesn't work after Choose Apps, select RightShot in the list, click the minus button, then add it again and choose Override System Protections.</p>
+  <p>Choose Apps lets you pick which apps RightShot may control, with Always or Ask First for each one. RightShot listens across your whole screen, and we haven't yet confirmed how right-drag and Scrolling Capture behave when it's limited to chosen apps, so RightShot's own screen asks for Override System Protections. If right-drag or Scrolling Capture doesn't work after Choose Apps, select RightShot in the list, click the minus button, then add it again and choose Override System Protections.</p>
 
   <h2>5. Changing your mind</h2>
   <p>You can remove RightShot from System &amp; App Protection Override at any time: select it and click the minus button. Right-drag and Auto-Scroll Area then stop working. You can still capture from the menu bar or with keyboard shortcuts.</p>
