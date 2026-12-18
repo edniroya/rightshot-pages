@@ -29,7 +29,8 @@
   <div class="summary"><b>In short:</b> from macOS 27.3, the permission right-drag needs is called System &amp; App Protection Override. macOS shows the same broad warning for every app that asks for it. FACT-TODO: one sentence on what RightShot uses it for.</div>
 
   <h2>1. Why macOS shows this warning</h2>
-  <p>Before macOS 27.3, RightShot asked for Accessibility. In macOS 27.3, Apple moved this kind of access into a new permission, System &amp; App Protection Override, in Privacy &amp; Security.</p>
+  <p>Before macOS 27.3, RightShot asked for Accessibility. In macOS 27.3, Apple moved this kind of access into a new permission, System &amp; App Protection Override, in Privacy &amp; Security. The Accessibility list now only shows apps with an Accessibility designation, such as screen readers.</p>
+  <img src="assets/help/accessibility-empty.webp" alt="The Accessibility page in macOS 27.3, saying only apps with an Accessibility designation, such as screen readers and voice control tools, appear there." width="792" height="428" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px">
   <p>Apple puts every app that needs this access into the same permission, so the sheet lists everything any of those apps could do, such as "Read, Change, Delete and Export All Your Data" and "Read and Monitor Everything". You see the same list whichever app you allow. It describes the permission, not what RightShot does with it.</p>
 
   <h2>2. What RightShot uses it for</h2>
@@ -42,10 +43,14 @@
 
   <h2>3. Turn it on</h2>
   <ol style="padding-left:20px">
-    <li>Open System Settings and choose Privacy &amp; Security.</li>
-    <li>Click System &amp; App Protection Override.</li>
-    <li>FACT-TODO: turn on RightShot, or click the plus button and add it from Applications.</li>
-    <li>When macOS shows the warning, choose Override System Protections. FACT-TODO: confirm the button order and any password or Touch ID step.</li>
+    <li>Open System Settings, choose Privacy &amp; Security, and click System &amp; App Protection Override.
+      <img src="assets/help/privacy-security-list.webp" alt="System Settings, Privacy and Security, with System and App Protection Override at the bottom of the list." width="789" height="443" loading="lazy" style="display:block;width:100%;max-width:420px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
+    <li>Click the plus button. Choose RightShot under Recently Requested, or click Choose App&hellip; and pick RightShot from your Applications folder. FACT-TODO: confirm RightShot shows under Recently Requested once it has asked.
+      <img src="assets/help/override-add-rightshot.webp" alt="RightShot in the System and App Protection Override list, with the plus button and its Choose App menu." width="749" height="173" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
+    <li>macOS asks whether to override system protections or choose specific apps. Click Override System Protections. Choose Apps is explained below.
+      <img src="assets/help/override-or-choose-apps.webp" alt="A macOS sheet with three buttons: Override System Protections, Cancel and Choose Apps." width="862" height="344" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
+    <li>macOS then lists what an app with this permission could do. Click OK on each row, then click Allow System &amp; App Protection Override. FACT-TODO: confirm the order of these two sheets and any password or Touch ID step.
+      <img src="assets/help/override-warning.webp" alt="The macOS warning listing what an app with this permission could do, with an OK button on each row and Allow System and App Protection Override at the bottom." width="861" height="486" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
     <li>FACT-TODO: whether RightShot picks it up straight away or needs reopening.</li>
   </ol>
 
