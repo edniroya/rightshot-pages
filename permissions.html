@@ -26,39 +26,46 @@
   <h1>Allowing RightShot on macOS 27.3</h1>
   <p class="meta">For macOS 27.3 and later.</p>
 
-  <div class="summary"><b>In short:</b> from macOS 27.3, the permission right-drag needs is called System &amp; App Protection Override. macOS shows the same broad warning for every app that asks for it. FACT-TODO: one sentence on what RightShot uses it for.</div>
+  <div class="summary"><b>In short:</b> from macOS 27.3, the permission right-drag needs is called System &amp; App Protection Override. macOS shows the same broad warning for every app that asks for it. RightShot uses it to tell a right-drag from a right-click, to let Esc cancel a recording's countdown, and for Auto-Scroll Area. It doesn't read other apps' windows or text.</div>
 
   <h2>1. Why macOS shows this warning</h2>
-  <p>Before macOS 27.3, RightShot asked for Accessibility. In macOS 27.3, Apple moved this kind of access into a new permission, System &amp; App Protection Override, in Privacy &amp; Security. The Accessibility list now only shows apps with an Accessibility designation, such as screen readers.</p>
+  <p>This permission used to be called Accessibility, and on macOS 27.0 to 27.2 it was called Device Control and Data Access. In macOS 27.3, Apple renamed it System &amp; App Protection Override, in Privacy &amp; Security. The Accessibility list now only shows apps with an Accessibility designation, such as screen readers.</p>
   <img src="assets/help/accessibility-empty.webp" alt="The Accessibility page in macOS 27.3, saying only apps with an Accessibility designation, such as screen readers and voice control tools, appear there." width="792" height="428" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px">
   <p>Apple puts every app that needs this access into the same permission, so the sheet lists everything any of those apps could do, such as "Read, Change, Delete and Export All Your Data" and "Read and Monitor Everything". You see the same list whichever app you allow. It describes the permission, not what RightShot does with it.</p>
 
   <h2>2. What RightShot uses it for</h2>
-  <p>FACT-TODO: what RightShot uses the permission for, from the facts file.</p>
+  <p>RightShot uses it for three things:</p>
+  <ul>
+    <li><b>Right-drag.</b> RightShot listens to the right mouse button only: press, drag and release. A plain right-click goes straight back to the app you're in, so its menu still opens. From each right-button event it reads only where the pointer is and which modifier keys are held, for the Start right-drag key setting.</li>
+    <li><b>Cancelling a recording.</b> During the 3-second countdown before a recording, RightShot watches for Esc so you can cancel. It acts on no other key, keeps nothing, and stops watching as soon as the recording starts or is cancelled.</li>
+    <li><b>Auto-Scroll Area (Pro).</b> While an Auto-Scroll capture you started is running, RightShot scrolls the area you chose. To stop when you take over, it checks how long ago you last pressed a key, clicked, moved the pointer or scrolled, never which key.</li>
+  </ul>
   <p>What RightShot doesn't do with it:</p>
   <ul>
-    <li>FACT-TODO: each thing RightShot doesn't do, from the facts file.</li>
+    <li>It doesn't read other apps' windows, buttons or text. RightShot makes no calls that read another app's interface.</li>
+    <li>It doesn't watch your typing. The only keys it notices are during the 3-second countdown, and it acts only on Esc. Keyboard shortcuts are registered with macOS separately and see only those exact shortcuts.</li>
+    <li>It isn't how RightShot gets window names for naming captures. Those come from macOS's window list, under Screen &amp; System Audio Recording.</li>
   </ul>
   <p>Captures stay on your Mac, as the <a href="privacy.html">privacy policy</a> explains.</p>
 
   <h2>3. Turn it on</h2>
   <ol style="padding-left:20px">
-    <li>Open System Settings, choose Privacy &amp; Security, and click System &amp; App Protection Override.
+    <li>When RightShot asks for the permission, it shows a short screen first and can open the right page in System Settings for you. To get there yourself, open System Settings, choose Privacy &amp; Security, and click System &amp; App Protection Override.
       <img src="assets/help/privacy-security-list.webp" alt="System Settings, Privacy and Security, with System and App Protection Override at the bottom of the list." width="789" height="443" loading="lazy" style="display:block;width:100%;max-width:420px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
-    <li>Click the plus button. Choose RightShot under Recently Requested, or click Choose App&hellip; and pick RightShot from your Applications folder. FACT-TODO: confirm RightShot shows under Recently Requested once it has asked.
+    <li>Click the plus button. Choose RightShot under Recently Requested, or click Choose App&hellip; and pick RightShot from your Applications folder.
       <img src="assets/help/override-add-rightshot.webp" alt="RightShot in the System and App Protection Override list, with the plus button and its Choose App menu." width="749" height="173" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
     <li>macOS asks whether to override system protections or choose specific apps. Click Override System Protections. Choose Apps is explained below.
       <img src="assets/help/override-or-choose-apps.webp" alt="A macOS sheet with three buttons: Override System Protections, Cancel and Choose Apps." width="862" height="344" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
-    <li>macOS then lists what an app with this permission could do. Click OK on each row, then click Allow System &amp; App Protection Override. FACT-TODO: confirm the order of these two sheets and any password or Touch ID step.
+    <li>macOS then lists what an app with this permission could do. Click OK on each row, then click Allow System &amp; App Protection Override.
       <img src="assets/help/override-warning.webp" alt="The macOS warning listing what an app with this permission could do, with an OK button on each row and Allow System and App Protection Override at the bottom." width="861" height="486" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
-    <li>FACT-TODO: whether RightShot picks it up straight away or needs reopening.</li>
+    <li>Go back to RightShot and right-drag to try it. If it doesn't start, quit and reopen RightShot.</li>
   </ol>
 
   <h2>4. If you choose Choose Apps</h2>
-  <p>FACT-TODO: what happens to right-drag and to the rest of RightShot if you choose Choose Apps instead.</p>
+  <p>Choose Apps lets you pick which apps RightShot may control, with Always or Ask First for each one. RightShot listens to the right mouse button across your whole screen, and we haven't yet confirmed how right-drag behaves when it's limited to chosen apps, so RightShot's own screen asks for Override System Protections. If right-drag doesn't work after Choose Apps, select RightShot in the list, click the minus button, then add it again and choose Override System Protections.</p>
 
   <h2>5. Changing your mind</h2>
-  <p>You can turn RightShot off in System &amp; App Protection Override at any time. FACT-TODO: what still works without it (for example capture from the menu bar).</p>
+  <p>You can remove RightShot from System &amp; App Protection Override at any time: select it and click the minus button. Right-drag and Auto-Scroll Area then stop working. You can still capture from the menu bar or with keyboard shortcuts.</p>
 
   <p style="margin-top:40px">Still stuck? Email <a href="mailto:hello@edniroya.com?subject=RightShot%20permission">hello@edniroya.com</a> and tell us your macOS version.</p>
 </main>
