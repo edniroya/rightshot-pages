@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Allowing RightShot on macOS 27.3 | RightShot</title>
+<meta name="description" content="Why macOS 27.3 shows a broad warning when you allow RightShot, what RightShot uses the permission for, and how to turn it on.">
+<link rel="canonical" href="https://rightshot.edniroya.com/permissions.html">
+<link rel="icon" type="image/png" href="assets/favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=20261130a">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-256.png" alt="">RightShot</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu"><svg class="i-open" viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 6.5h13M3.5 13.5h13"/></svg><svg class="i-close" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+    <nav class="nav-links" id="nav-menu" aria-label="Main"><a href="./#features">Features</a><a href="./#pro">Pro</a><a href="./#pricing">Pricing</a><a href="./#faq">FAQ</a><a href="changelog.html">What's new</a><a class="nav-sm" href="support.html">Support</a></nav>
+    <div class="nav-actions"><a class="btn btn-soft" href="support.html">Support</a><a class="btn btn-dark" href="./#download">Download</a></div>
+  </div>
+</header>
+
+<main class="doc-page">
+  <h1>Allowing RightShot on macOS 27.3</h1>
+  <p class="meta">For macOS 27.3 and later.</p>
+
+  <div class="summary"><b>In short:</b> from macOS 27.3, the permission right-drag needs is called System &amp; App Protection Override. macOS shows the same broad warning for every app that asks for it. RightShot uses it to tell a right-drag from a right-click, for Scrolling Capture and Auto-Scroll Area, and to let Esc cancel a recording's countdown. RightShot doesn't use it to read other apps' windows or text.</div>
+
+  <h2>1. Why macOS shows this warning</h2>
+  <p>This permission used to be called Accessibility, and on macOS 27.0 to 27.2 it was called Device Control and Data Access. In macOS 27.3, Apple renamed it System &amp; App Protection Override, in Privacy &amp; Security. The Accessibility list now only shows apps with an Accessibility designation, such as screen readers.</p>
+  <img src="assets/help/accessibility-empty.webp" alt="The Accessibility page in macOS 27.3, saying only apps with an Accessibility designation, such as screen readers and voice control tools, appear there." width="792" height="428" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px">
+  <p>Apple puts every app that needs this access into the same permission, so the sheet lists everything any of those apps could do, such as "Read, Change, Delete and Export All Your Data" and "Read and Monitor Everything". You see the same list whichever app you allow. It describes the permission, not what RightShot does with it.</p>
+
+  <h2>2. What RightShot uses it for</h2>
+  <p>RightShot uses it for four things:</p>
+  <ul>
+    <li><b>Right-drag.</b> RightShot listens to the right mouse button only: press, drag and release. A plain right-click is passed on to the app you're in when you let go, so its menu still opens. From each right-button event it reads only where the pointer is and which modifier keys are held, for the Start right-drag key setting.</li>
+    <li><b>Scrolling Capture (Pro).</b> Only while you capture a scrolling area, RightShot listens to scrolling, and nothing else. It may slow your scrolling, so each step can be stitched into the tall screenshot, and it passes every scroll on to the app. It stops listening when the capture ends.</li>
+    <li><b>Cancelling a recording.</b> During the 3-second countdown before a recording, RightShot watches for Esc so you can cancel. It acts on no other key, keeps nothing, and stops watching as soon as the recording starts or is cancelled.</li>
+    <li><b>Auto-Scroll Area (Pro).</b> While an Auto-Scroll capture you started is running, RightShot moves the pointer to the middle of the area you chose and scrolls it. To stop when you take over, it checks how long ago you last pressed a key, clicked, moved the pointer or scrolled, never which key, and whether Esc is held.</li>
+  </ul>
+  <p>What RightShot doesn't do with it:</p>
+  <ul>
+    <li>It doesn't read other apps' windows, buttons or text. RightShot makes no calls that read another app's interface.</li>
+    <li>It doesn't watch your typing. The only key it acts on is Esc: during a recording's 3-second countdown, to cancel, and while Auto-Scroll Area runs, to stop. Keyboard shortcuts are registered with macOS separately and see only those exact shortcuts.</li>
+    <li>It isn't how RightShot gets window names for naming captures. Those come from macOS's window list, under Screen &amp; System Audio Recording.</li>
+  </ul>
+  <p>Captures stay on your Mac, as the <a href="privacy.html">privacy policy</a> explains.</p>
+
+  <h2>3. Turn it on</h2>
+  <ol style="padding-left:20px">
+    <li>When RightShot asks for the permission, it shows a short screen first and can open the right page in System Settings for you. To get there yourself, open System Settings, choose Privacy &amp; Security, and click System &amp; App Protection Override.
+      <img src="assets/help/privacy-security-list.webp" alt="System Settings, Privacy and Security, with System and App Protection Override at the bottom of the list." width="789" height="443" loading="lazy" style="display:block;width:100%;max-width:420px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
+    <li>Click the plus button, then Choose App&hellip;, and pick RightShot from your Applications folder.
+      <img src="assets/help/override-add-rightshot.webp" alt="RightShot in the System and App Protection Override list, with the plus button and its Choose App menu." width="749" height="173" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
+    <li>macOS asks whether to override system protections or choose specific apps. Click Override System Protections. Choose Apps is explained below.
+      <img src="assets/help/override-or-choose-apps.webp" alt="A macOS sheet with three buttons: Override System Protections, Cancel and Choose Apps." width="862" height="344" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
+    <li>macOS then lists what an app with this permission could do. Click OK on each row, then click Allow System &amp; App Protection Override.
+      <img src="assets/help/override-warning.webp" alt="The macOS warning listing what an app with this permission could do, with an OK button on each row and Allow System and App Protection Override at the bottom." width="861" height="486" loading="lazy" style="display:block;width:100%;max-width:672px;height:auto;border-radius:4px;margin:12px 0 4px"></li>
+    <li>Go back to RightShot and right-drag to try it. If it doesn't start, quit and reopen RightShot.</li>
+  </ol>
+
+  <h2>4. If you choose Choose Apps</h2>
+  <p>Choose Apps lets you pick which apps RightShot may control, with Always or Ask First for each one. RightShot listens across your whole screen, and we haven't yet confirmed how right-drag, Scrolling Capture and Auto-Scroll Area behave when it's limited to chosen apps, so RightShot's own screen asks for Override System Protections. If any of these doesn't work after Choose Apps, select RightShot in the list, click the minus button, then add it again and choose Override System Protections.</p>
+
+  <h2>5. Changing your mind</h2>
+  <p>You can remove RightShot from System &amp; App Protection Override at any time: select it and click the minus button. Right-drag and Auto-Scroll Area then stop working. You can still capture from the menu bar or with keyboard shortcuts.</p>
+
+  <p style="margin-top:40px">Still stuck? Email <a href="mailto:hello@edniroya.com?subject=RightShot%20permission">hello@edniroya.com</a> and tell us your macOS version.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./" style="font-size:15px"><img src="assets/icon-256.png" alt="" style="width:22px;height:22px">RightShot</a>
+    <span>&copy; 2026 Edniroya Ltd</span>
+    <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="changelog.html">What's new</a><a href="support.html">Support</a><a href="mailto:hello@edniroya.com">hello@edniroya.com</a></nav>
+  </div>
+</footer>
+<script src="assets/site.js?v=20261120e"></script>
+</body>
+</html>
