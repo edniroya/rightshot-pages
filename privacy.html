@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | RightShot</title>
-<meta name="description" content="RightShot keeps your screenshots and recordings on your Mac. No account, no analytics, no tracking.">
+<meta name="description" content="RightShot keeps your screenshots and recordings on your Mac. No account, no tracking, no cookies.">
 <link rel="canonical" href="https://rightshot.edniroya.com/privacy.html">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,9 +24,9 @@
 
 <main class="doc-page">
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: 18 December 2026 · Version 1.9</p>
+  <p class="meta">Last updated: 19 December 2026 · Version 1.10</p>
 
-  <div class="summary"><b>In short:</b> RightShot keeps everything you capture on your Mac. There is no RightShot account, no analytics and no tracking, and nothing you capture is ever sent to us, so we never see your screenshots, recordings or anything in them. If you buy Pro on this website, the companies that take your payment and send your licence key see what they need for that, as section 6 explains.</div>
+  <div class="summary"><b>In short:</b> RightShot keeps everything you capture on your Mac. There is no RightShot account, no tracking and no cookies, and nothing you capture is ever sent to us, so we never see your screenshots, recordings or anything in them. We count downloads, update checks and sales as anonymous daily totals, never who you are, as section 8 explains. If you buy Pro on this website, the companies that take your payment and send your licence key see what they need for that, as section 6 explains.</div>
 
   <h2>1. Who we are</h2>
   <p>RightShot is made by Edniroya Ltd ("we", "us"), registered in England and Wales, company number 09367944, with its registered office at 3rd Floor, 86-90 Paul Street, London EC2A 4NE, United Kingdom. Edniroya Ltd is the data controller for the little personal data described here. Contact us at <a href="mailto:hello@edniroya.com">hello@edniroya.com</a>.</p>
@@ -78,12 +78,14 @@
   <p>The RightShot app makes two small checks:</p>
   <ul>
     <li><b>Cancelled keys,</b> about once a week, once you have entered a licence key. It downloads the signed list of cancelled licence keys from our licence server. It sends no key, email address or other personal data. The server sees your IP address, like any web request.</li>
-    <li><b>Updates,</b> about once a day. It reads <code>rightshot.edniroya.com/appcast.xml</code> to see if there is a new version. It sends no system profile; like any download, the request shows which version of RightShot is asking. GitHub, which hosts this website, sees your IP address.</li>
+    <li><b>Updates,</b> about once a day. It reads the update feed to see if there is a new version. Versions after 1.1.1 ask our licence server, which adds one to that day's count for the version asking and then sends the feed from this website; earlier versions read <code>rightshot.edniroya.com/appcast.xml</code> directly. It sends no system profile; like any download, the request shows which version of RightShot is asking. Our licence server and GitHub, which hosts this website, see your IP address, like any web request; we don't store it.</li>
   </ul>
   <p>Apart from these two checks, RightShot makes no internet requests of its own. Links you choose, such as Help or the privacy policy, open in your browser.</p>
 
   <h2>8. This website</h2>
-  <p>This site is hosted on GitHub Pages and uses fonts from Google Fonts. Like any web host, GitHub and Google may log your IP address and browser details to deliver and protect their services. The site sets no cookies and runs no analytics. The checkout page you reach from Buy Pro is run by Stripe, not us, and Stripe may set its own cookies there.</p>
+  <p>This site is hosted on GitHub Pages and uses fonts from Google Fonts. Like any web host, GitHub and Google may log your IP address and browser details to deliver and protect their services. The site sets no cookies and stores nothing in your browser.</p>
+  <p><b>Counting downloads and sales.</b> When you press Download or Buy Pro, our licence server adds one to that day's total. The total is labelled with where you came from: a tag in the link you followed, such as <code>?src=newsletter</code>, or else the name of the website that linked you here. When you buy, the same label goes on your Stripe checkout, so a sale, and a refund of it, counts under it too. We keep only these daily totals, never your IP address, browser details or anything else that could identify you, and we use them to see how many people download RightShot, how many buy it, and which places send them.</p>
+  <p>The checkout page you reach from Buy Pro is run by Stripe, not us, and Stripe may set its own cookies there.</p>
 
   <h2>9. If you contact us</h2>
   <p>If you email us, we use your email address and what you send only to reply and to fix the problem you report. We keep support emails for up to two years, then delete them. Never send us screenshots that contain anything you don't want us to see.</p>
@@ -105,6 +107,6 @@
     <nav aria-label="Footer"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="changelog.html">What's new</a><a href="support.html">Support</a><a href="mailto:hello@edniroya.com">hello@edniroya.com</a></nav>
   </div>
 </footer>
-<script src="assets/site.js?v=20261120e"></script>
+<script src="assets/site.js?v=20261219a"></script>
 </body>
 </html>

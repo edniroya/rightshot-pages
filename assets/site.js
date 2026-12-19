@@ -85,3 +85,24 @@
     });
   });
 })();
+
+// Download and Buy Pro go through the licence server, which counts them as anonymous daily totals. This adds a
+// short label for where the visitor came from: the ?src= tag on this page's address, or else the website that
+// linked here. Nothing is stored in the browser and no cookie is set.
+(function () {
+  var plain = /^[a-z0-9][a-z0-9._-]{0,47}$/;
+  var src = (new URLSearchParams(window.location.search).get("src") || "").trim().toLowerCase();
+  if (!plain.test(src)) {
+    src = "";
+    try {
+      var from = document.referrer ? new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, "") : "";
+      if (from && from !== window.location.hostname.replace(/^www\./, "") && plain.test(from)) src = from;
+    } catch (e) { src = ""; }
+  }
+  if (!src) return;
+  document.querySelectorAll('a[href^="https://rightshot-licence.ednrs.workers.dev/download"], a[href^="https://rightshot-licence.ednrs.workers.dev/buy"]').forEach(function (a) {
+    var url = new URL(a.href);
+    url.searchParams.set("src", src);
+    a.href = url.toString();
+  });
+})();
