@@ -3,18 +3,229 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RightShot: right-drag to capture on Mac</title>
-<meta name="description" content="RightShot is a Mac screenshot and screen recording app. Hold the right mouse button and drag to capture, then edit and paste where you took it.">
+<title>RightShot: right-drag screenshot and screen recorder for Mac</title>
+<meta name="description" content="RightShot is a screenshot and screen recording app for Mac. Hold the right mouse button and drag to capture, mark it up and paste. Free, with optional Pro.">
 <link rel="canonical" href="https://rightshot.edniroya.com/">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/icon-256.png">
-<meta property="og:title" content="RightShot: right-drag to capture on Mac">
-<meta property="og:description" content="Hold the right mouse button and drag. That's a screenshot.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RightShot">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://rightshot.edniroya.com/">
+<meta property="og:title" content="RightShot: right-drag screenshot and screen recorder for Mac">
+<meta property="og:description" content="Hold the right mouse button and drag. That's a screenshot, already on your clipboard and ready to mark up.">
 <meta property="og:image" content="https://rightshot.edniroya.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The RightShot icon beside a screenshot with RightShot's markup tools under it.">
 <meta name="twitter:card" content="summary_large_image">
+<!-- schema:start -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://rightshot.edniroya.com/#org",
+   "name": "Edniroya Ltd",
+   "url": "https://rightshot.edniroya.com/",
+   "email": "hello@edniroya.com",
+   "logo": "https://rightshot.edniroya.com/assets/icon-512.png"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://rightshot.edniroya.com/#website",
+   "url": "https://rightshot.edniroya.com/",
+   "name": "RightShot",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://rightshot.edniroya.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://rightshot.edniroya.com/#app",
+   "name": "RightShot",
+   "alternateName": "RightShot for Mac",
+   "description": "A screenshot and screen recording app for Mac. Hold the right mouse button and drag to capture, then mark it up and paste. Free, with an optional one-time RightShot Pro purchase and a 14-day free trial.",
+   "url": "https://rightshot.edniroya.com/",
+   "downloadUrl": "https://rightshot-licence.ednrs.workers.dev/download",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "Screenshot and screen recording",
+   "operatingSystem": "macOS 26 or later",
+   "processorRequirements": "Apple silicon or Intel",
+   "softwareVersion": "1.1.1",
+   "releaseNotes": "https://rightshot.edniroya.com/changelog.html",
+   "image": "https://rightshot.edniroya.com/assets/og-image.png",
+   "screenshot": [
+    "https://rightshot.edniroya.com/assets/shot-markup.jpg",
+    "https://rightshot.edniroya.com/assets/shot-menu.jpg",
+    "https://rightshot.edniroya.com/assets/shot-page.jpg",
+    "https://rightshot.edniroya.com/assets/shot-record.jpg",
+    "https://rightshot.edniroya.com/assets/shot-studio.jpg"
+   ],
+   "featureList": [
+    "Right-drag to capture an area",
+    "Hold the right button for a capture menu",
+    "Markup: boxes, circles, arrows, numbered steps, text, highlighter, magnifier, blur and redact",
+    "Screen and browser tab recording with system audio and microphone",
+    "Copy Text from anything on screen",
+    "A shelf of the last 30 captures",
+    "Pro: Recording Studio, camera bubble, Scrolling Capture, Save as GIF, Create Guide, Studio and Auto Redact"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "RightShot",
+     "price": "0",
+     "priceCurrency": "GBP",
+     "url": "https://rightshot.edniroya.com/#download"
+    },
+    {
+     "@type": "Offer",
+     "name": "RightShot Pro",
+     "price": "22.99",
+     "priceCurrency": "GBP",
+     "url": "https://rightshot.edniroya.com/#pricing"
+    },
+    {
+     "@type": "Offer",
+     "name": "RightShot Pro",
+     "price": "25.99",
+     "priceCurrency": "EUR",
+     "url": "https://rightshot.edniroya.com/#pricing"
+    },
+    {
+     "@type": "Offer",
+     "name": "RightShot Pro",
+     "price": "27.99",
+     "priceCurrency": "USD",
+     "url": "https://rightshot.edniroya.com/#pricing"
+    }
+   ],
+   "publisher": {
+    "@id": "https://rightshot.edniroya.com/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://rightshot.edniroya.com/#extension",
+   "name": "RightShot browser extension",
+   "description": "Captures a full web page, a section, an area or the visible page in Chrome, Brave or Edge, and lets you mark it up. Works on its own or with RightShot for Mac.",
+   "url": "https://chromewebstore.google.com/detail/rightshot/adfhiflmcijabcmelnndfnlocofpcgao",
+   "applicationCategory": "BrowserApplication",
+   "operatingSystem": "Chrome, Brave or Edge on any computer",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "GBP"
+   },
+   "publisher": {
+    "@id": "https://rightshot.edniroya.com/#org"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://rightshot.edniroya.com/#faq",
+   "url": "https://rightshot.edniroya.com/",
+   "isPartOf": {
+    "@id": "https://rightshot.edniroya.com/#website"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Will I lose my normal right-click?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A quick right-click goes straight to the app you're in, as it always has. RightShot only acts when you drag with the right button held, or hold it still for about half a second."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is RightShot free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Capturing, editing, screen recording, Copy Text, the shelf and the browser extension are free forever, with no account. RightShot Pro adds Recording Studio, the camera bubble, Scrolling Capture on the Mac and in the extension, GIFs, Create Guide, Studio, Auto Redact and shelf search, for one payment of £22.99, €25.99 or US$27.99, with a 14-day free trial first."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is RightShot different from the Mac's own screenshot tool?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The tool built into macOS starts with a keyboard shortcut, such as Shift-Command-4. RightShot starts from the right mouse button, so you capture without reaching for the keyboard, and the capture lands on your clipboard with the markup tools right under it. RightShot also has Copy Text, a shelf of your last 30 captures and a browser extension for whole web pages, plus, with Pro, Scrolling Capture, Recording Studio and Auto Redact."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which Macs does RightShot run on?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Any Mac with Apple silicon or an Intel processor, on macOS 26 or later. The browser extension works in Chrome, Brave and Edge on any computer."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What permissions does RightShot need?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Screen and System Audio Recording, so it can capture what's on screen. Right-drag also needs Accessibility, so RightShot can tell a right-drag from a right-click. On macOS 27.3 and later, this is called System & App Protection Override, and macOS shows a broad warning for it: <a href=\"https://rightshot.edniroya.com/permissions.html\">here's what it means<\/a>. You can capture from the menu bar with Screen and System Audio Recording alone. RightShot asks for the microphone or the camera only when you turn them on for a recording."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does anything leave my Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nothing you capture ever does. Captures, recordings, text recognition, captions and Auto Redact all run on your Mac, and there's no account, no tracking and no cookies. RightShot checks for updates about once a day and, once you have entered a licence key, for cancelled keys about once a week, and sends nothing about you either time. We count downloads, update checks and sales only as anonymous daily totals. The browser extension sends only feedback you choose to send. See the <a href=\"https://rightshot.edniroya.com/privacy.html\">privacy policy<\/a>."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are updates included?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. One purchase includes every RightShot 1 update, with any Pro tools they add. If there's ever a RightShot 2, it may be a paid upgrade. Upgrading will be your choice, and you keep the version you have with its Pro tools."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does the free trial work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Choose Start Free Trial on any Pro tool. You get every Pro tool for 14 days, and nothing is charged. When it ends, Pro tools ask you to unlock them, and everything free keeps working."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I unlock Pro after buying it here?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your licence key unlocks RightShot for Mac downloaded from this website. It shows on the page after you pay, and arrives by email from licence@edniroya.com. Click Open in RightShot, or click the RightShot icon in the menu bar, choose RightShot Pro, then Enter licence key, and paste it. To keep Pro unlocked, RightShot checks about once a week that the key hasn't been cancelled, and needs to check at least once every 30 days. Lost it? <a href=\"https://rightshot-licence.ednrs.workers.dev/recover\">Get it sent again<\/a>."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I get a refund?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Email <a href=\"mailto:hello@edniroya.com?subject=RightShot%20refund\">hello@edniroya.com<\/a> within 30 days of buying and we'll refund you in full, no reason needed. Your key stops working once it's refunded. See the <a href=\"https://rightshot.edniroya.com/refund.html\">refund policy<\/a>."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work with a trackpad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. On supported trackpads, press with two fingers and drag. Capture Area in the menu bar works with a one-finger drag too."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- schema:end -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
@@ -66,9 +277,9 @@
 
 <main>
   <div class="wrap hero">
-    <a class="pill-note" href="#download"><b>Now available</b> to download for Mac <span aria-hidden="true">&#8599;</span></a>
+    <a class="pill-note" href="#download"><b>Free for Mac</b> with a 14-day Pro trial <span aria-hidden="true">&#8599;</span></a>
     <h1>Meet <img src="assets/icon-512.png" alt=""> RightShot</h1>
-    <p class="lede">Hold the right mouse button and drag. That's a screenshot. Mark it up where you took it, and it's already on your clipboard.</p>
+    <p class="lede">The screenshot and screen recording app for Mac that lives on your right mouse button. Hold it and drag: that's a screenshot, on your clipboard and ready to mark up.</p>
     <div class="cta">
       <a class="btn btn-dark btn-lg" href="#download"><svg aria-hidden="true"><use href="#i-down"/></svg>Download for Mac</a>
       <a class="btn btn-soft btn-lg" href="#features">See what it does</a>
@@ -87,18 +298,18 @@
     <div class="split">
       <h2 class="big">Capture the way<br>you already point</h2>
       <div>
-        <p>Other tools make you remember a shortcut, then aim. RightShot puts capture on the button your hand is already resting on. Right-drag over anything, let go, and it's copied.</p>
-        <p>A quick right-click still opens the menu you expect. Hold still instead, and RightShot's own menu opens beside the pointer.</p>
+        <p>Other tools make you remember a shortcut, then aim. RightShot puts capture on the button your finger is already resting on. Right-drag over anything, let go, and it's copied.</p>
+        <p>A quick right-click still opens the menu you expect. Hold the button still instead, and RightShot's own menu opens beside the pointer.</p>
       </div>
     </div>
 
     <div class="showcase">
       <div class="show-tabs">
-        <button class="show-tab on" type="button" aria-pressed="true" data-i="0"><b>Right-drag and mark up</b><span>Release, and the capture is on your clipboard with boxes, circles, arrows, numbered steps, text, highlighter, magnifier, blur and redact right under it. Every edit updates the clipboard.</span></button>
-        <button class="show-tab" type="button" aria-pressed="false" data-i="1"><b>Hold for the menu</b><span>Keep the right button still for half a second and every capture is beside your pointer: area, window, full screen, text and recording.</span></button>
-        <button class="show-tab" type="button" aria-pressed="false" data-i="2"><b>Whole web pages</b><span>The free extension captures a full page, a section, an area or what's on screen, and lets you mark it up with boxes, arrows, text and blur, on any computer. With RightShot for Mac: the full editor, Record This Tab and, with Pro, Scrolling Area.</span></button>
-        <button class="show-tab" type="button" aria-pressed="false" data-i="3"><b>Record the screen, free</b><span>An area, a window, the whole screen or one browser tab, with system audio and your microphone when you want them.</span></button>
-        <button class="show-tab" type="button" aria-pressed="false" data-i="4"><b>Stays out of your way</b><span>Pick apps where the right button is left alone, such as games and 3D tools, or only start a capture while you hold a key.</span></button>
+        <button class="show-tab on" type="button" aria-pressed="true" data-i="0"><b>Right-drag and mark up</b><span>Let go, and the capture is on your clipboard with the markup tools right under it: boxes, circles, arrows, numbered steps, text, highlighter, magnifier, blur and redact. Every edit updates the clipboard as you go.</span></button>
+        <button class="show-tab" type="button" aria-pressed="false" data-i="1"><b>Hold for the menu</b><span>Hold the right button still for half a second, and every kind of capture opens beside your pointer: area, window, full screen, Copy Text and recording.</span></button>
+        <button class="show-tab" type="button" aria-pressed="false" data-i="2"><b>Whole web pages</b><span>The free browser extension captures a full page, a section, an area or the visible page on any computer, and lets you mark it up with boxes, arrows, text and blur. Pair it with RightShot for Mac for the full editor and Record This Tab, plus Scrolling Area with Pro.</span></button>
+        <button class="show-tab" type="button" aria-pressed="false" data-i="3"><b>Record the screen, free</b><span>Record an area, a window, the whole screen or one browser tab, with system audio and your microphone when you want them.</span></button>
+        <button class="show-tab" type="button" aria-pressed="false" data-i="4"><b>Stays out of your way</b><span>Choose apps where the right button is left alone, such as games and 3D tools. Or have right-drag start only while you hold a key.</span></button>
       </div>
       <div class="stage">
         <img class="on" src="assets/shot-markup.jpg" alt="A capture of a dashboard with its selection handles and the RightShot toolbar underneath." loading="lazy" data-i="0">
@@ -110,11 +321,11 @@
     </div>
 
     <div class="facts">
-      <div class="fact"><svg aria-hidden="true"><use href="#i-scan"/></svg><p><b>Copy Text, free.</b> Drag over anything on screen, even a picture or a video, and paste its words as plain text. Read on your Mac.</p></div>
-      <div class="fact"><svg aria-hidden="true"><use href="#i-image"/></svg><p><b>A card, or the shelf.</b> After each capture, a card in the corner to copy, save, edit, rename, make smaller or drag. Or the shelf: your last 30 captures and recordings along the top of the screen. Click to copy, drag, Space to preview, pin.</p></div>
-      <div class="fact"><svg aria-hidden="true"><use href="#i-folder"/></svg><p><b>Saved where you want it.</b> Clipboard only, or Pictures/RightShot by default, your Desktop or any folder you choose.</p></div>
-      <div class="fact"><svg aria-hidden="true"><use href="#i-screen"/></svg><p><b>Right-click any web page.</b> In Chrome, Brave or Edge, right-click and choose RightShot, or press Option+Shift (Alt+Shift on Windows) with P for full page, E for section, A for area or V for visible page. Without the Mac app, a capture opens in a tab to mark up, copy or download.</p></div>
-      <div class="fact"><svg aria-hidden="true"><use href="#i-clock"/></svg><p><b>Timed capture and a magnifier.</b> Pixel-exact edges, the previous area again, and shortcuts you can change.</p></div>
+      <div class="fact"><svg aria-hidden="true"><use href="#i-scan"/></svg><p><b>Copy Text, free.</b> Drag over anything on screen, even a picture or a video, and paste its words as plain text. The text is read on your Mac, never online.</p></div>
+      <div class="fact"><svg aria-hidden="true"><use href="#i-image"/></svg><p><b>A card, or the shelf.</b> After each capture, a card in the corner lets you copy, save, edit, rename, make it smaller or drag it out. Prefer the shelf? It keeps your last 30 captures and recordings along the top of the screen: click to copy, drag out, press Space to preview, or pin.</p></div>
+      <div class="fact"><svg aria-hidden="true"><use href="#i-folder"/></svg><p><b>Saved where you want it.</b> On the clipboard only, or also saved to Pictures/RightShot, your Desktop or any folder you choose.</p></div>
+      <div class="fact"><svg aria-hidden="true"><use href="#i-screen"/></svg><p><b>Right-click any web page.</b> In Chrome, Brave or Edge, right-click and choose RightShot, or press Option+Shift (Alt+Shift on Windows) with P for full page, E for section, A for area or V for visible page. Without the Mac app, each capture opens in a new tab, ready to mark up, copy or download.</p></div>
+      <div class="fact"><svg aria-hidden="true"><use href="#i-clock"/></svg><p><b>Precise when you need it.</b> A magnifier for pixel-exact edges, timed capture, the previous area again in one step, and keyboard shortcuts you can change.</p></div>
       <div class="fact"><svg aria-hidden="true"><use href="#i-down"/></svg><p><b>The formats you need.</b> PNG or PDF for captures. MP4 or MOV at up to 60 frames per second for recordings.</p></div>
     </div>
   </section>
@@ -128,15 +339,15 @@
       <div class="pro-b-pic"><img class="pro-pic" src="assets/shot-studio.jpg" alt="RightShot Studio framing a screenshot on an orange gradient, with background, padding and watermark controls." loading="lazy"></div>
       <div class="pro-b-cols">
         <dl class="pro-dl">
-          <div class="pro-row"><dt>Recording Studio</dt><dd>Zoom in where you click, a bigger cursor and click rings, and speed up or cut the moments the mouse is still. Blur, label or redact anything, add captions with an .srt file, then trim, crop, frame and export at 1080p or as a GIF. Works on any video.</dd></div>
-          <div class="pro-row"><dt>Camera bubble</dt><dd>See yourself in a circle while you record, in four sizes, and you're in the saved video. On a portrait video, stack yourself above or below the screen.</dd></div>
+          <div class="pro-row"><dt>Recording Studio</dt><dd>Zooms in where you click, enlarges the cursor, adds click rings, and speeds up or cuts the moments the mouse is still. Blur, label or redact anything, add captions from an .srt file, then trim, crop, frame and export at 1080p or as a GIF. Open any MP4 or MOV to frame, crop, trim, caption and export it too; click zoom, cursor and still-moment effects need a RightShot recording.</dd></div>
+          <div class="pro-row"><dt>Camera bubble</dt><dd>See yourself in a circle while you record, in four sizes, and the saved video shows you just as you saw it. For a portrait video, stack yourself above or below the screen.</dd></div>
           <div class="pro-row"><dt>Scrolling Capture</dt><dd>Drag over a chat, a document or a long list in any app, scroll, and get one tall screenshot, or let Auto-Scroll Area scroll it for you. In the browser extension too, with RightShot for Mac.</dd></div>
           <div class="pro-row"><dt>Save as GIF</dt><dd>Turn a recording into a GIF that fits in a chat, a doc or a pull request.</dd></div>
         </dl>
         <dl class="pro-dl">
-          <div class="pro-row"><dt>Create Guide</dt><dd>Mark steps while you record, or collect screenshots, add captions, then save a numbered guide as a PDF, or copy its written steps as Markdown.</dd></div>
+          <div class="pro-row"><dt>Create Guide</dt><dd>Mark steps while you record, or collect screenshots and add captions. Then save a numbered guide as a PDF, or copy its steps as Markdown.</dd></div>
           <div class="pro-row"><dt>Studio</dt><dd>Present a screenshot on a gradient with padding, rounded corners, an adjustable shadow and your watermark.</dd></div>
-          <div class="pro-row"><dt>Auto Redact</dt><dd>Finds faces, email addresses, phone, account and card numbers, and sort codes on your Mac, and covers the kinds you tick. It can miss faint text, so check before you share.</dd></div>
+          <div class="pro-row"><dt>Auto Redact</dt><dd>Finds faces, email addresses, phone, account and card numbers, and sort codes, all on your Mac, and covers the kinds you tick. It can miss faint text, so check before you share.</dd></div>
           <div class="pro-row"><dt>Shelf search</dt><dd>Find any screenshot on the shelf by the words in it, and add screenshots to a guide in one step.</dd></div>
         </dl>
       </div>
@@ -190,7 +401,7 @@
     <div class="split">
       <div>
         <h2 class="big">Download RightShot</h2>
-        <p style="color:var(--muted);margin-top:18px">Apple silicon and Intel Macs, macOS 26 or later. Notarised by Apple, and it tells you when there's an update. On macOS 27.3 or later, read <a href="permissions.html">what the permission warning means</a> before you allow right-drag.</p>
+        <p style="color:var(--muted);margin-top:18px">Apple silicon and Intel Macs, macOS 26 or later. Notarised by Apple, and it tells you when an update is ready. On macOS 27.3 or later, read <a href="permissions.html">what the permission warning means</a> before you allow right-drag.</p>
       </div>
       <div class="dl">
         <a class="row" href="https://rightshot-licence.ednrs.workers.dev/download"><div><b>RightShot for Mac</b><small>Free, with a 14-day Pro trial</small></div><span class="badge-slot"><span class="btn btn-dark"><svg aria-hidden="true"><use href="#i-down"/></svg>Download</span></span></a>
@@ -208,16 +419,24 @@
           <p>No. A quick right-click goes straight to the app you're in, as it always has. RightShot only acts when you drag with the right button held, or hold it still for about half a second.</p>
         </details>
         <details>
+          <summary>Is RightShot free?</summary>
+          <p>Yes. Capturing, editing, screen recording, Copy Text, the shelf and the browser extension are free forever, with no account. RightShot Pro adds Recording Studio, the camera bubble, Scrolling Capture on the Mac and in the extension, GIFs, Create Guide, Studio, Auto Redact and shelf search, for one payment of £22.99, €25.99 or US$27.99, with a 14-day free trial first.</p>
+        </details>
+        <details>
+          <summary>How is RightShot different from the Mac's own screenshot tool?</summary>
+          <p>The tool built into macOS starts with a keyboard shortcut, such as Shift-Command-4. RightShot starts from the right mouse button, so you capture without reaching for the keyboard, and the capture lands on your clipboard with the markup tools right under it. RightShot also has Copy Text, a shelf of your last 30 captures and a browser extension for whole web pages, plus, with Pro, Scrolling Capture, Recording Studio and Auto Redact.</p>
+        </details>
+        <details>
+          <summary>Which Macs does RightShot run on?</summary>
+          <p>Any Mac with Apple silicon or an Intel processor, on macOS 26 or later. The browser extension works in Chrome, Brave and Edge on any computer.</p>
+        </details>
+        <details>
           <summary>What permissions does RightShot need?</summary>
           <p>Screen and System Audio Recording, so it can capture what's on screen. Right-drag also needs Accessibility, so RightShot can tell a right-drag from a right-click. On macOS 27.3 and later, this is called System &amp; App Protection Override, and macOS shows a broad warning for it: <a href="permissions.html">here's what it means</a>. You can capture from the menu bar with Screen and System Audio Recording alone. RightShot asks for the microphone or the camera only when you turn them on for a recording.</p>
         </details>
         <details>
           <summary>Does anything leave my Mac?</summary>
           <p>Nothing you capture ever does. Captures, recordings, text recognition, captions and Auto Redact all run on your Mac, and there's no account, no tracking and no cookies. RightShot checks for updates about once a day and, once you have entered a licence key, for cancelled keys about once a week, and sends nothing about you either time. We count downloads, update checks and sales only as anonymous daily totals. The browser extension sends only feedback you choose to send. See the <a href="privacy.html">privacy policy</a>.</p>
-        </details>
-        <details>
-          <summary>What's free and what's Pro?</summary>
-          <p>Capturing, editing, recording, Copy Text, the shelf and the browser extension are free. Pro adds Recording Studio, the camera bubble, Scrolling Capture on the Mac, GIFs, Create Guide, Studio, Auto Redact and shelf search.</p>
         </details>
         <details>
           <summary>Are updates included?</summary>
