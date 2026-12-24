@@ -23,7 +23,8 @@
 .hero .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 
 /* The demo */
-.lab { position: relative; margin-top: 56px; border-radius: 28px; overflow: hidden; aspect-ratio: 16 / 9.4; background: var(--sky); user-select: none; -webkit-user-select: none; cursor: crosshair; container-type: inline-size; }
+.hero-film { margin-top: 52px; }
+.lab { position: relative; border-radius: 28px; overflow: hidden; aspect-ratio: 16 / 9.4; background: var(--sky); user-select: none; -webkit-user-select: none; cursor: crosshair; container-type: inline-size; }
 .scene { position: absolute; inset: 0; background: var(--sky); }
 .win { position: absolute; left: 11%; right: 11%; top: 6%; border-radius: 12px; overflow: hidden; background: #fff; box-shadow: var(--lift); }
 .win img { width: 100%; height: auto; pointer-events: none; }
@@ -206,7 +207,6 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .home .price li em { font-style: normal; color: #6a6a72; } .home .price.pro li em { color: #4c4868; }
 .home .note-bar { max-width: none; }
 .home section.wrap { margin-top: 128px; }
-.home #watch { margin-top: 88px; }
 
 @media (max-width: 1000px) {
   .c4 { grid-column: span 6; } .c5, .c7 { grid-column: span 12; }
@@ -216,11 +216,11 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 @media (max-width: 760px) {
   .hero { padding-top: 40px; }
   .hero-top, .sec-head, .stay { grid-template-columns: 1fr; }
-  .lab { margin-top: 36px; border-radius: 20px; aspect-ratio: 4 / 4.7; }
+  .lab { border-radius: 20px; aspect-ratio: 4 / 4.7; }
   .win { left: 5%; right: auto; width: 150%; top: 5%; }
   .lab-foot { left: 10px; bottom: 10px; }
   .gestures { gap: 0 14px; } .gestures b { font-size: 18px; } .gestures span { font-size: 13px; line-height: 1.4; margin-top: 2px; }
-  .home section.wrap { margin-top: 96px; } .home #watch { margin-top: 64px; }
+  .home section.wrap { margin-top: 96px; } .hero-film { margin-top: 36px; }
   .sec-head { margin-bottom: 26px; }
   .grid { gap: 12px; } .c4 { grid-column: span 12; }
   #share .c7 .pic { height: 176px; } #share .c7 video { width: 100%; }
