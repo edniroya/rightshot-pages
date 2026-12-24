@@ -149,13 +149,16 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .pic-cap img { width: 100%; border-radius: 12px 12px 0 0; }
 .pic-cap span { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); padding: 7px 12px; border-radius: 8px; background: rgba(12, 12, 16, .86); color: #fff; font-size: 16px; font-weight: 500; white-space: nowrap; }
 .pic-cap mark { background: none; color: #b9c0ff; }
-.pic-cam { display: flex; align-items: center; justify-content: center; gap: 14px; }
-.pic-cam i { position: relative; display: block; width: 78px; height: 138px; border-radius: 10px; overflow: hidden; background: linear-gradient(#fff, #fff) 50% 40% / 74% 34% no-repeat, #c9d2f5; box-shadow: 0 8px 20px -8px rgba(20, 24, 50, .4); }
-.pic-cam .l1 { width: 158px; background: linear-gradient(#fff, #fff) 50% 50% / 80% 70% no-repeat, #c9d2f5; }
-.pic-cam b { position: absolute; left: 0; right: 0; height: 50%; background: radial-gradient(circle at 50% 42%, #734732 0 13px, transparent 14px), radial-gradient(ellipse at 50% 112%, #2f3567 0 31px, transparent 32px), #f2b4a4; }
-.pic-cam .l1 b { left: auto; right: 8px; bottom: 8px; width: 46px; height: 46px; border: 2px solid #fff; border-radius: 50%; background: radial-gradient(circle at 50% 42%, #734732 0 8px, transparent 9px), radial-gradient(circle at 50% 108%, #2f3567 0 18px, transparent 19px), #f2b4a4; }
-.pic-cam .l2 { background: linear-gradient(#fff, #fff) 50% 88% / 80% 36% no-repeat, #c9d2f5; } .pic-cam .l2 b { top: 0; }
-.pic-cam .l3 { background: linear-gradient(#fff, #fff) 50% 12% / 80% 36% no-repeat, #c9d2f5; } .pic-cam .l3 b { bottom: 0; }
+.pic-cam { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; padding-bottom: 14px; }
+.pic-cam figure { flex: 0 1 82px; margin: 0; text-align: center; }
+.pic-cam div { display: flex; flex-direction: column; height: 148px; border-radius: 10px; overflow: hidden; box-shadow: var(--lift); }
+.pic-cam div > * { display: block; width: 100%; height: 50%; min-height: 0; }
+.pic-cam img { object-fit: cover; object-position: 52% 60%; }
+.pic-cam figcaption { margin-top: 9px; font-size: 13px; font-weight: 500; line-height: 1.2; }
+.pic-cam .corner { flex: 0 1 142px; }
+.pic-cam .corner div { position: relative; height: 90px; }
+.pic-cam .corner img { height: 100%; }
+.pic-cam .corner svg { position: absolute; right: 7px; bottom: 7px; width: 42px; height: 42px; border: 2px solid #fff; border-radius: 50%; }
 .pic-still { display: grid; align-content: center; gap: 10px; }
 .tl { display: flex; gap: 3px; height: 40px; }
 .tl i { flex: 3; border-radius: 8px; background: var(--app); } .tl i:last-child { flex: 2; }

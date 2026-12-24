@@ -254,6 +254,7 @@
     <symbol id="i-solid" viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="10" rx="1.5" fill="currentColor"/></symbol>
     <symbol id="i-undo" viewBox="0 0 24 24"><path d="M8 5L4 9l4 4M4.5 9H14a5 5 0 010 10h-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15 15l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-person" viewBox="0 0 80 76" preserveAspectRatio="xMidYMax slice"><path fill="#f6c9b8" d="M-40-20h160v120H-40z"/><path fill="#2f3567" d="M8 80c0-17 13-24 32-24s32 7 32 24z"/><path fill="#6a412c" d="M33 44h14v13c0 4-3 7-7 7s-7-3-7-7z"/><path fill="#1d1a22" d="M22 31c0-13 7-21 18-21s18 8 18 21v6H22z"/><path fill="#7d4e36" d="M26 30c0-7 6-10 14-10s14 3 14 10v5c0 9-6 16-14 16s-14-7-14-16z"/><g fill="#1d1a22"><circle cx="34" cy="34" r="1.7"/><circle cx="46" cy="34" r="1.7"/></g><path d="M36 41.5c2.5 2 5.5 2 8 0" fill="none" stroke="#3d2417" stroke-width="1.6" stroke-linecap="round"/></symbol>
   </defs>
 </svg>
 
@@ -444,7 +445,11 @@
       <article class="card c4 plain">
         <header><h3>Put yourself in the video</h3><span class="tag">Camera bubble</span></header>
         <p>See yourself in a circle while you record. For a portrait video, sit above or below your screen instead.</p>
-        <div class="pic pic-cam" role="img" aria-label="Three layouts: a circle in the corner, you on top, and you on the bottom."><i class="l1"><b></b></i><i class="l2"><b></b></i><i class="l3"><b></b></i></div>
+        <div class="pic pic-cam">
+          <figure class="corner"><div><img src="assets/home/zoom.webp" width="1200" height="728" loading="lazy" alt=""><svg aria-hidden="true"><use href="#i-person"/></svg></div><figcaption>In a corner</figcaption></figure>
+          <figure><div><svg aria-hidden="true"><use href="#i-person"/></svg><img src="assets/home/zoom.webp" width="1200" height="728" loading="lazy" alt=""></div><figcaption>Above</figcaption></figure>
+          <figure><div><img src="assets/home/zoom.webp" width="1200" height="728" loading="lazy" alt=""><svg aria-hidden="true"><use href="#i-person"/></svg></div><figcaption>Below</figcaption></figure>
+        </div>
       </article>
       <article class="card c4 plain">
         <header><h3>Skip the waiting</h3><span class="tag">Still moments</span></header>
