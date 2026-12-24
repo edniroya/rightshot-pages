@@ -18,7 +18,7 @@ SITE = "https://rightshot.edniroya.com/"
 START, END = "<!-- schema:start -->", "<!-- schema:end -->"
 
 # Facts that are not read from the page. Keep them in step with the site.
-MAC_VERSION = "1.1.1"
+MAC_VERSION = "1.2"
 PRO_PRICES = [("22.99", "GBP"), ("25.99", "EUR"), ("27.99", "USD")]
 EXTENSION_URL = "https://chromewebstore.google.com/detail/rightshot/adfhiflmcijabcmelnndfnlocofpcgao"
 

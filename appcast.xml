@@ -3,6 +3,19 @@
     <channel>
         <title>RightShot</title>
         <item>
+            <title>1.2</title>
+            <pubDate>Thu, 24 Dec 2026 15:43:22 +0900</pubDate>
+            <sparkle:version>60</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://rightshot.edniroya.com/download/RightShot-1.2-60.dmg" length="6432268" type="application/octet-stream" sparkle:edSignature="3Rl2dOZdNnNL4qbOKuVKXlVwcM4KarWUqTQslOb/XptPtDZacBFre1lnNYfsz0Ch678QxlREQPTrt8IgaCz/Bw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://rightshot.edniroya.com/download/RightShot60-59.delta" sparkle:deltaFrom="59" length="1286686" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9P/kllUEUKaJG11rQLPs2VM34p4+0Q3ug3ERWt/ds4ZLAlirqmCOE7DxdOx1GAH6Hta4bjXc3OANgwdRWMxlCQ=="/>
+                <enclosure url="https://rightshot.edniroya.com/download/RightShot60-58.delta" sparkle:deltaFrom="58" length="1380910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0D9TPVA7oIvZc383zNuIyw2qF7P+oGsxtr0KvcMdrF4qppSnBhJMtOMnojjVGSLq88xuQ1tavB9NceVPvo96Cg=="/>
+                <enclosure url="https://rightshot.edniroya.com/download/RightShot60-52.delta" sparkle:deltaFrom="52" length="2154410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XaWsklNVydktdyCmOhfnlIbsm5fdX2khMxLT8SdGDhzgxIfdxbfQUYKhSGEvSvbi8Qoc4SJQW4OwpJcDF8vQAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.1.1</title>
             <pubDate>Fri, 18 Dec 2026 22:30:58 +0900</pubDate>
             <sparkle:version>59</sparkle:version>
@@ -24,14 +37,6 @@
             <sparkle:deltas>
                 <enclosure url="https://rightshot.edniroya.com/download/RightShot58-52.delta" sparkle:deltaFrom="52" length="1622770" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U7whhE90hl+vpr7NfsCMpIW9sKj8Uj/AlvoNsyDp0lLjOTcoXyyGsa4Ct+mIF7GC2Pwd6IM1ZjnxuvTFIJeoCA=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Tue, 01 Dec 2026 12:38:13 +0900</pubDate>
-            <sparkle:version>52</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://rightshot.edniroya.com/download/RightShot-1.0-52.dmg" length="4788231" type="application/octet-stream" sparkle:edSignature="6jN+TPSLcxSZCG66AKJhLrK4Pci3yztuXuY6mcKFodJzmJJbNbMZ45H9dkJkLBkXIaiFjJXUTmZe2BQG+W43Cw=="/>
         </item>
     </channel>
 </rss>
