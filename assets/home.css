@@ -100,7 +100,7 @@
 .pic-menu { display: flex; justify-content: center; align-items: flex-start; }
 .pic-menu .menu { width: 250px; margin-top: 2px; }
 .pic-text { display: grid; align-content: center; gap: 10px; }
-.sign { padding: 15px 18px; border-radius: 11px; background: #1f5f63; transform: rotate(-2deg); box-shadow: var(--lift); }
+.sign { padding: 15px 18px; border-radius: 11px; background: #1f5f63; box-shadow: var(--lift); }
 .sign span { display: inline-block; padding: 6px 10px; outline: 1.5px solid #fff; background: rgba(255, 255, 255, .16); color: #f3fbfa; font-size: 17px; font-weight: 600; line-height: 1.25; }
 .note { margin-left: 16%; padding: 9px 14px; border-radius: 11px; background: #fff; box-shadow: var(--lift); font-size: 14px; }
 .note small { display: block; font-size: 12px; color: var(--muted); }
