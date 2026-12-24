@@ -6,8 +6,8 @@ Key facts:
 
 - Runs on Macs with Apple silicon or Intel, macOS 26 or later. Downloaded from this website, notarised by Apple, with built-in updates.
 - Free: right-drag capture, a capture menu opened by holding the right button still, area, window and full-screen capture, markup (boxes, circles, arrows, numbered steps, text, highlighter, magnifier, blur, redact, crop), screen and browser tab recording with system audio and microphone, Copy Text from anything on screen, a shelf of the last 30 captures and recordings, and the browser extension. No account.
-- RightShot Pro: one payment of £22.99 (€25.99, US$27.99), tax included, no subscription. Includes every RightShot 1 update. Adds Recording Studio (zoom on clicks, cut still moments, captions, 1080p export), camera bubble, Scrolling Capture, Save as GIF, Create Guide, Studio backgrounds and watermarks, Auto Redact and shelf search. Full refund within 30 days.
-- Privacy: captures, recordings, text recognition and Auto Redact run on the Mac. No account, no tracking, no cookies. Downloads, update checks and sales are counted only as anonymous daily totals.
+- RightShot Pro: one payment of £22.99 (€25.99, US$27.99), tax included, no subscription. Includes every RightShot 1 update. Adds Recording Studio (zooms, Clean Voice noise removal, smooth cursor, cut still moments, captions, 1080p export), camera bubble, Scrolling Capture, Save as GIF, Create Guide, Studio backgrounds and watermarks, Auto Redact and shelf search. Full refund within 30 days.
+- Privacy: captures, recordings, text recognition, Clean Voice and Auto Redact run on the Mac. No account, no tracking, no cookies. Downloads, update checks and sales are counted only as anonymous daily totals.
 - Browser extension: free for Chrome, Brave and Edge on any computer. Captures a full page, a section, an area or the visible page, with markup. Scrolling Area in the extension needs RightShot for Mac with Pro.
 - Right-drag needs the Accessibility permission, called System & App Protection Override on macOS 27.3 and later. Capturing from the menu bar needs only Screen and System Audio Recording.
 
