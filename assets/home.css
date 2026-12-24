@@ -150,7 +150,7 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .pic-cap mark { background: none; color: #b9c0ff; }
 .pic-cam { display: flex; align-items: center; justify-content: center; gap: 14px; }
 .pic-cam i { position: relative; display: block; width: 78px; height: 138px; border-radius: 10px; overflow: hidden; background: linear-gradient(#fff, #fff) 50% 40% / 74% 34% no-repeat, #c9d2f5; box-shadow: 0 8px 20px -8px rgba(20, 24, 50, .4); }
-.pic-cam .l1 { width: 158px; background: linear-gradient(#fff, #fff) 50% 50% / 80% 70% no-repeat, #c9d2f5; height: 104px; }
+.pic-cam .l1 { width: 158px; background: linear-gradient(#fff, #fff) 50% 50% / 80% 70% no-repeat, #c9d2f5; }
 .pic-cam b { position: absolute; left: 0; right: 0; height: 50%; background: radial-gradient(circle at 50% 42%, #734732 0 13px, transparent 14px), radial-gradient(ellipse at 50% 112%, #2f3567 0 31px, transparent 32px), #f2b4a4; }
 .pic-cam .l1 b { left: auto; right: 8px; bottom: 8px; width: 46px; height: 46px; border: 2px solid #fff; border-radius: 50%; background: radial-gradient(circle at 50% 42%, #734732 0 8px, transparent 9px), radial-gradient(circle at 50% 108%, #2f3567 0 18px, transparent 19px), #f2b4a4; }
 .pic-cam .l2 { background: linear-gradient(#fff, #fff) 50% 88% / 80% 36% no-repeat, #c9d2f5; } .pic-cam .l2 b { top: 0; }
