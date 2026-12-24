@@ -202,6 +202,12 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .home .price.pro .btn-line { border-color: rgba(30, 24, 70, .35); }
 .home .price.pro .btn-line:hover { background: rgba(255, 255, 255, .4); }
 .home .price.pro .buy-note a { color: #2f35a0; }
+.price-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 36px; margin: -6px 0; }
+.money { width: 144px; background: rgba(255, 255, 255, .5); }
+.money[hidden] { display: none; }
+.money button { font-size: 16px; }
+.price .where { margin: 4px 0 0; font-size: 13px; color: #3f3d5c; }
+.home .price .amount { font-variant-numeric: tabular-nums; }
 .home .price .name { font-size: 16px; font-weight: 500; color: var(--ink); }
 .home .price li span { flex: 1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; }
 .home .price li em { font-style: normal; color: #6a6a72; } .home .price.pro li em { color: #4c4868; }

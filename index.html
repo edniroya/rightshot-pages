@@ -532,9 +532,17 @@
         <a class="btn btn-line" href="#download">Download</a>
       </div>
       <div class="price pro">
-        <span class="name">RightShot Pro</span>
-        <div class="amount">£22.99<small>€25.99 · US$27.99</small></div>
+        <div class="price-top">
+          <span class="name">RightShot Pro</span>
+          <div class="seg money" id="money" role="group" aria-label="Show the price in" hidden>
+            <button type="button" data-price="US$27.99" data-where="the US" aria-label="US dollars" aria-pressed="true">$</button>
+            <button type="button" data-price="£22.99" data-where="the UK" aria-label="Pounds" aria-pressed="false">£</button>
+            <button type="button" data-price="€25.99" data-where="the EU" aria-label="Euros" aria-pressed="false">€</button>
+          </div>
+        </div>
+        <div class="amount" id="amount" aria-live="polite">US$27.99<small>£22.99 · €25.99</small></div>
         <span class="when">One time, tax included. 14-day free trial first</span>
+        <p class="where" id="where" hidden></p>
         <ul>
           <li><svg><use href="#i-check"/></svg><span>Everything in RightShot, and every RightShot 1 update</span></li>
           <li><svg><use href="#i-check"/></svg><span>Recordings that look edited <em>Recording Studio</em></span></li>

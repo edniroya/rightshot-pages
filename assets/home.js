@@ -321,4 +321,20 @@
     var pic = root.querySelector(".pic-back"), all = root.querySelectorAll(".swatches button");
     all.forEach(function (b) { b.addEventListener("click", function () { pic.dataset.bg = b.dataset.bg; all.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); }); });
   })();
+
+  /* One price at a time, dollars first. Checkout works out the country for itself, so choosing here only changes what
+     the page shows. */
+  (function () {
+    var root = document.getElementById("money"), amount = document.getElementById("amount"), where = document.getElementById("where");
+    if (!root || !amount || !where) return;
+    var all = [].slice.call(root.querySelectorAll("button"));
+    function show(b) {
+      all.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      amount.textContent = b.dataset.price;
+      where.textContent = "The price in " + b.dataset.where + ". Checkout uses the price for your country.";
+    }
+    all.forEach(function (b) { b.addEventListener("click", function () { show(b); }); });
+    show(all[0]);
+    root.hidden = where.hidden = false;
+  })();
 })();
