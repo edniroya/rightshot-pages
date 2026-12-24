@@ -71,21 +71,6 @@
   });
 })();
 
-// Features showcase: each button shows its own screenshot.
-(function () {
-  var tabs = document.querySelectorAll('.show-tab');
-  var imgs = document.querySelectorAll('.stage img');
-  tabs.forEach(function (t) {
-    t.addEventListener('click', function () {
-      var i = t.getAttribute('data-i');
-      tabs.forEach(function (x) { var on = x === t; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false'); });
-      var stage = document.querySelector('.stage');
-      if (stage && stage.getBoundingClientRect().top < 64) stage.scrollIntoView({ block: 'start' });
-      imgs.forEach(function (im) { var on = im.getAttribute('data-i') === i; im.classList.toggle('on', on); if (on) im.removeAttribute('aria-hidden'); else im.setAttribute('aria-hidden', 'true'); });
-    });
-  });
-})();
-
 // Download and Buy Pro go through the licence server, which counts them as anonymous daily totals. This adds a
 // short label for where the visitor came from: the ?src= tag on this page's address, or else the website that
 // linked here. Nothing is stored in the browser and no cookie is set.
