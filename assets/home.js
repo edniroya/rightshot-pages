@@ -155,7 +155,7 @@
         var asked = picking; clear();
         press = { kind: "select", from: p, right: right, el: null, asked: asked };
         down(true);
-        if (!asked) press.timer = setTimeout(function () { if (press && !press.el) { mark("hold"); openMenu(p); press = { kind: "menu" }; } }, 500);
+        press.timer = setTimeout(function () { if (press && !press.el) { mark("hold"); openMenu(p); press = { kind: "menu" }; } }, 500);
       }
       lab.setPointerCapture(e.pointerId);
     });
