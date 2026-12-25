@@ -73,26 +73,7 @@ a { color: inherit; }
 .btn-lg { height: 44px; padding: 0 22px; font-size: 16px; font-weight: 400; }
 .btn svg { width: 16px; height: 16px; }
 
-/* Hero */
-.hero { text-align: center; padding: 64px 0 32px; }
-.pill-note {
-  display: inline-flex; align-items: center; gap: 8px;
-  font-size: 13px; color: var(--ink-2); padding: 5px 7px 5px 13px;
-  border-radius: var(--r-pill); background: var(--card); text-decoration: none;
-}
-.pill-note b { font-weight: 500; color: var(--ink); }
-.pill-note span { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #fff; font-size: 12px; }
-.hero h1 {
-  margin: 24px 0 0; font-weight: 500; letter-spacing: -0.01em;
-  font-size: clamp(40px, 5.4vw, 60px); line-height: 1;
-  display: flex; align-items: center; justify-content: center; gap: 0.22em; flex-wrap: wrap;
-}
-.hero h1 img { width: 0.95em; height: 0.95em; }
-.hero p.lede { max-width: 600px; margin: 20px auto 0; font-size: clamp(16px, 1.6vw, 18px); line-height: 1.625; color: var(--muted); }
-.hero .cta { display: flex; gap: 10px; justify-content: center; margin-top: 28px; flex-wrap: wrap; }
-
 /* Film */
-.demo { margin: 44px auto 0; max-width: 976px; }
 .film { position: relative; border-radius: var(--r-card); overflow: hidden; background: #837ff0; aspect-ratio: 16 / 9; box-shadow: 0 30px 80px -40px rgba(74, 87, 232, 0.45); }
 .film video { width: 100%; height: 100%; display: block; object-fit: cover; }
 .play, .sound {
@@ -121,58 +102,7 @@ section.wrap { margin-top: 128px; scroll-margin-top: 84px; }
 .big { font-weight: 500; letter-spacing: -0.01em; font-size: clamp(28px, 3.4vw, 36px); line-height: 1.12; margin: 0; }
 .split p { margin: 0 0 14px; font-size: 17px; line-height: 1.65; color: var(--ink-2); }
 
-.panel { background: #fff; border: 1px solid var(--line); border-bottom: 0; border-radius: var(--r-inner) var(--r-inner) 0 0; padding: 18px; }
-
-/* Features showcase */
-.showcase { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; margin-top: 48px; align-items: center; }
-.show-tabs { display: grid; gap: 4px; }
-.show-tab { text-align: left; background: none; border: 0; border-left: 2px solid var(--line); padding: 12px 0 12px 20px; font: inherit; color: var(--ink); cursor: pointer; }
-.show-tab b { display: block; font-size: 17px; font-weight: 500; letter-spacing: -0.01em; color: var(--muted); transition: color .2s; }
-.show-tab span { display: none; margin-top: 6px; font-size: 15px; color: var(--ink-2); line-height: 1.6; }
-.show-tab:hover b { color: var(--ink); }
-.show-tab.on { border-left-color: var(--peri); }
-.show-tab.on b { color: var(--ink); }
-.show-tab.on span { display: block; }
-.stage { position: relative; scroll-margin-top: 84px; border-radius: var(--r-card); background: linear-gradient(140deg, #f4f5ff 0%, var(--peri-tint) 60%, #e2e6ff 100%); aspect-ratio: 16 / 10; overflow: hidden; }
-.stage img { position: absolute; top: 36px; left: 36px; width: calc(100% - 72px); height: calc(100% - 72px); object-fit: cover; object-position: top center; border-radius: var(--r-inner); box-shadow: 0 24px 60px rgba(30, 36, 90, 0.16); background: #fff; opacity: 0; transition: opacity .35s; }
-.stage img.tall { object-position: 50% 72%; }
-.stage img.on { opacity: 1; }
-.facts { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; margin-top: 56px; border-top: 1px solid var(--line); }
-.fact { display: flex; gap: 12px; align-items: flex-start; padding: 16px 0; border-bottom: 1px solid var(--line); }
-.fact svg { width: 16px; height: 16px; flex: none; margin-top: 3px; color: var(--peri); }
-.fact p { margin: 0; font-size: 14px; color: var(--ink-2); line-height: 1.6; }
-.fact b { font-weight: 500; color: var(--ink); }
-@media (max-width: 900px) {
-  .showcase { grid-template-columns: 1fr; gap: 28px; }
-  .stage { order: -1; }
-  .facts { grid-template-columns: 1fr; }
-}
-@media (max-width: 600px) {
-  .stage img { top: 22px; left: 22px; width: calc(100% - 44px); height: calc(100% - 44px); }
-  .show-tab { padding: 11px 0 11px 16px; }
-  .show-tab b { font-size: 16px; }
-  .facts { margin-top: 40px; }
-}
-
-/* Pro */
-.pro-row { display: grid; grid-template-columns: 150px 1fr; gap: 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
-.pro-row dt { font-size: 14px; font-weight: 500; color: var(--ink); }
-.pro-row dd { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ink-2); }
-.pro-pic { width: 100%; display: block; border-radius: 12px; border: 1px solid var(--line); }
-@media (max-width: 600px) { .pro-row { grid-template-columns: 1fr; gap: 4px; } }
-
-.pro-b { background: var(--card); border-radius: var(--r-card); padding: 48px; }
-.pro-b-head { display: grid; grid-template-columns: 5fr 6fr; gap: 56px; align-items: end; }
-.pro-lede { margin: 0; font-size: 17px; line-height: 1.65; color: var(--ink-2); }
-.pro-b-pic { margin-top: 32px; border-radius: 12px; overflow: hidden; aspect-ratio: 1400 / 560; border: 1px solid var(--line); }
-.pro-b-pic .pro-pic { border: 0; border-radius: 0; height: 100%; object-fit: cover; object-position: center 35%; }
-.pro-b-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; margin-top: 28px; }
-.pro-b .pro-dl { margin: 0; border-top: 1px solid #d6d6da; }
-.pro-b .pro-row { border-bottom-color: #d6d6da; }
-@media (max-width: 900px) { .pro-b { padding: 32px 22px; } .pro-b-head { grid-template-columns: 1fr; gap: 14px 0; } .pro-b-cols { grid-template-columns: 1fr; gap: 0; } .pro-b .pro-dl + .pro-dl { border-top: 0; } .pro-b-pic { aspect-ratio: 1400 / 678; } }
-
 /* Pricing */
-.center { text-align: center; }
 .price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; max-width: 840px; margin: 36px auto 0; text-align: left; }
 .price { background: var(--card); border-radius: var(--r-card); padding: 28px; display: flex; flex-direction: column; }
 .price .name { font-size: 14px; color: var(--muted); }
@@ -258,7 +188,6 @@ footer a:hover { color: var(--ink); }
   .nav-actions .btn-soft { display: none; }
   .nav-links .nav-sm { display: block; }
   .nav.open .nav-links { padding: 4px 16px 12px; }
-  .hero { padding-top: 44px; }
   .play { right: 12px; bottom: 12px; height: 40px; font-size: 14px; }
   .play small { display: none; }
   .sound { right: 12px; top: 12px; }
