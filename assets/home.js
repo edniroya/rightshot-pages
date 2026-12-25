@@ -27,7 +27,7 @@
   (function () {
     var lab = document.getElementById("lab"), scene = document.getElementById("scene");
     var layer = document.getElementById("lab-layer"), hint = document.getElementById("lab-hint");
-    var mouse = document.getElementById("lab-mouse");
+    var mouse = document.getElementById("lab-mouse"), foot = hint.parentNode;
     var buttons = document.querySelectorAll("[data-play]");
     if (!lab || !scene || !layer) return;
     var fine = window.matchMedia("(pointer: fine)").matches;
@@ -41,15 +41,15 @@
     function say(t) { hint.textContent = t; }
     function down(on) { mouse.classList.toggle("down", on); }
     function mark(name) { buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.play === name)); }); }
-    function clear() { layer.innerHTML = ""; shot = null; press = null; picking = false; down(false); }
+    function clear() { layer.innerHTML = ""; foot.classList.remove("away"); shot = null; press = null; picking = false; down(false); }
     function add(cls, tag) { var e = document.createElement(tag || "div"); e.className = cls; layer.appendChild(e); return e; }
     function place(e, b) { e.style.left = b.x + "px"; e.style.top = b.y + "px"; if (b.w != null) { e.style.width = b.w + "px"; e.style.height = b.h + "px"; } }
     function at(ev) { var r = lab.getBoundingClientRect(); return { x: Math.max(0, Math.min(r.width, ev.clientX - r.left)), y: Math.max(0, Math.min(r.height, ev.clientY - r.top)) }; }
     function between(a, b) { return { x: Math.min(a.x, b.x), y: Math.min(a.y, b.y), w: Math.abs(a.x - b.x), h: Math.abs(a.y - b.y) }; }
     function inLab(sel) { var r = lab.getBoundingClientRect(), e = lab.querySelector(sel).getBoundingClientRect(); return { x: e.left - r.left, y: e.top - r.top, w: e.width, h: e.height }; }
-    // Keeps a floating panel inside the demo.
-    function tuck(e, x, y) {
-      place(e, { x: Math.max(8, Math.min(x, lab.clientWidth - e.offsetWidth - 8)), y: Math.max(8, Math.min(y, lab.clientHeight - e.offsetHeight - 8)) });
+    // Keeps a floating panel inside the demo, and above the hint when the hint is on show.
+    function tuck(e, x, y, floor) {
+      place(e, { x: Math.max(8, Math.min(x, lab.clientWidth - e.offsetWidth - 8)), y: Math.max(8, Math.min(y, (floor || lab.clientHeight) - e.offsetHeight - 8)) });
     }
     function copyOf(b) {
       var c = scene.cloneNode(true);
@@ -70,10 +70,10 @@
         return '<button type="button" data-tool="' + t[0] + '" aria-label="' + t[1] + '" title="' + t[1] + '" aria-pressed="false">' + icon(t[2]) + "</button>";
       }).join("") + '<button type="button" data-undo aria-label="Undo" title="Undo" disabled>' + icon("i-undo") + '</button><span>Copied</span><button type="button" class="done">Done</button>';
       var below = b.y + b.h + 10;
-      tuck(bar, b.x, below + 42 > lab.clientHeight - 6 ? b.y + b.h - 52 : below);
       shot = { el: el, bar: bar, box: b, tool: null, marks: [] };
       pick("arrow");
       say(note || "Copied. Now draw on it: pick a tool and drag.");
+      tuck(bar, b.x, below + 42 > lab.clientHeight - 6 ? b.y + b.h - 52 : below, foot.offsetTop);
       bar.addEventListener("click", function (e) {
         var t = e.target.closest("button"); if (!t || !shot) return;
         if (t.dataset.tool) pick(t.dataset.tool);
@@ -116,7 +116,8 @@
     }
     function openMenu(p) {
       clear();
-      var m = add("menu"); fillMenu(m, true); tuck(m, p.x + 6, p.y + 6);
+      // The menu is nearly as tall as the demo, so the hint steps aside for it.
+      var m = add("menu"); fillMenu(m, true); tuck(m, p.x + 6, p.y + 6); foot.classList.add("away");
       say("Every kind of capture. Pick one to see what it does.");
       m.addEventListener("click", function (e) {
         var b = e.target.closest("[data-m]"); if (!b) return;
@@ -126,7 +127,7 @@
         else if (what === "screen") capture({ x: 0, y: 0, w: lab.clientWidth, h: lab.clientHeight });
         else if (what === "previous" && last) capture(last);
         else if (what === "area" || what === "previous") { clear(); picking = true; say("Now drag over the part you want."); }
-        else say(what);
+        else { clear(); say(what); }
       });
       return m;
     }
@@ -134,8 +135,8 @@
       clear();
       var m = add("menu mac");
       m.innerHTML = "<div>Back</div><div>Reload</div><hr><div>Save As…</div><div>Print…</div><hr><div>Copy</div><div>Inspect</div>";
-      tuck(m, p.x, p.y);
       say("A quick right-click still opens your Mac's own menu.");
+      tuck(m, p.x, p.y, foot.offsetTop);
     }
 
     // A real mouse. The right button captures; the left draws on a capture, and outside one it captures too.
