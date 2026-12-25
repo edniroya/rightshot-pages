@@ -89,15 +89,26 @@ def home_graph(page):
         "releaseNotes": SITE + "changelog.html",
         "image": SITE + "assets/og-image.png",
         "screenshot": [SITE + "assets/" + n for n in (
-            "shot-markup.jpg", "shot-menu.jpg", "shot-page.jpg", "shot-record.jpg", "shot-studio.jpg")],
+            "home/capture-marked.webp", "home/shelf.webp", "home/studio-zooms.webp", "home/studio-camera.webp",
+            "home/studio-markup.webp", "home/studio-look.webp", "home/guide.webp")],
+        "video": {"@id": SITE + "#film"},
         "featureList": [
             "Right-drag to capture an area",
             "Hold the right button for a capture menu",
             "Markup: boxes, circles, arrows, numbered steps, text, highlighter, magnifier, blur and redact",
             "Screen and browser tab recording with system audio and microphone",
             "Copy Text from anything on screen",
-            "A shelf of the last 30 captures",
-            "Pro: Recording Studio, camera bubble, Scrolling Capture, Save as GIF, Create Guide, Studio and Auto Redact",
+            "A shelf of the last 30 captures and recordings",
+            "Pro: Recording Studio, with zooms on clicks, smooth cursor movement, cut still moments and markup on video",
+            "Pro: Clean Voice, which takes out background noise",
+            "Pro: captions written on your Mac, kept in the video and as an .srt file",
+            "Pro: camera bubble",
+            "Pro: Scrolling Capture",
+            "Pro: Save as GIF",
+            "Pro: Create Guide, for step-by-step guides",
+            "Pro: Studio backgrounds and watermarks",
+            "Pro: Auto Redact in screenshots and recordings",
+            "Pro: search the text inside your captures",
         ],
         "offers": [
             {"@type": "Offer", "name": "RightShot", "price": "0", "priceCurrency": "GBP", "url": SITE + "#download"},
@@ -105,6 +116,20 @@ def home_graph(page):
             {"@type": "Offer", "name": "RightShot Pro", "price": p, "priceCurrency": c, "url": SITE + "#pricing"}
             for p, c in PRO_PRICES
         ],
+        "publisher": {"@id": SITE + "#org"},
+    }
+    film = {
+        "@type": "VideoObject",
+        "@id": SITE + "#film",
+        "name": "The Right Button: the RightShot film",
+        "description": (
+            "How RightShot works on a Mac: click the right button for your Mac's menu, hold it for "
+            "RightShot's menu, or drag for a screenshot. Then the shelf, recording and Auto Redact."
+        ),
+        "thumbnailUrl": SITE + "assets/film-poster.jpg",
+        "contentUrl": SITE + "assets/rightshot-film.mp4",
+        "uploadDate": "2026-12-01T10:53:12+09:00",
+        "duration": "PT1M10S",
         "publisher": {"@id": SITE + "#org"},
     }
     extension = {
@@ -121,7 +146,7 @@ def home_graph(page):
         "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"},
         "publisher": {"@id": SITE + "#org"},
     }
-    return [org, website, mac, extension, faq_page(page, SITE)]
+    return [org, website, mac, film, extension, faq_page(page, SITE)]
 
 
 PAGES = {
