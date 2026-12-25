@@ -113,6 +113,8 @@
       el.style.cssText = "position:absolute;left:0;top:0;width:" + b.w + "px;height:" + b.h + "px;transform:scale(" + k + ");transform-origin:0 0;animation:none;box-shadow:none;pointer-events:none";
       t.appendChild(el);
       say("Your capture waits in the corner. Drag again, or hold still for the menu.");
+      // On a phone the hint is as wide as the demo, so the capture waits above it.
+      if (foot.offsetLeft + foot.offsetWidth > lab.clientWidth - t.offsetWidth - 18) t.style.bottom = lab.clientHeight - foot.offsetTop + 8 + "px";
     }
     function openMenu(p) {
       clear();
@@ -243,13 +245,23 @@
         ghost.remove();
       }
     }
-    buttons.forEach(function (b) { b.addEventListener("click", function (e) { lastPointer = e.pointerType || lastPointer; play(b.dataset.play); }); });
+    // The three moves sit under the film too, so pressing one opens the demo first.
+    var pic = scene.querySelector("img"), panel = document.getElementById("try"), film = document.getElementById("filmVideo");
+    buttons.forEach(function (b) { b.addEventListener("click", function (e) {
+      lastPointer = e.pointerType || lastPointer;
+      if (panel.hidden) { document.getElementById("hv-1").click(); panel.scrollIntoView({ block: panel.offsetHeight > innerHeight - 140 ? "start" : "nearest" }); }
+      if (pic.complete) return play(b.dataset.play);
+      var mine = ++run; mark(b.dataset.play);
+      pic.addEventListener("load", function () { if (mine === run) play(b.dataset.play); }, { once: true });
+    }); });
+    panel.addEventListener("tabopen", function () { width = lab.clientWidth; });
+    panel.addEventListener("tabclose", function () { run++; clear(); mark(null); last = null; say(IDLE); });
+    document.getElementById("watch").addEventListener("tabclose", function () { film.pause(); });
     say(IDLE);
     var width = lab.clientWidth;
     window.addEventListener("resize", function () { if (lab.clientWidth === width) return; width = lab.clientWidth; run++; clear(); mark(null); last = null; say(IDLE); });
 
     // Plays the drag once, when the sample page has loaded and the demo is on screen.
-    var pic = scene.querySelector("img");
     function first() { setTimeout(function () { if (run === 0) play("drag"); }, 700); }
     if (!window.IntersectionObserver) return;
     var seen = new IntersectionObserver(function (es) {
@@ -270,15 +282,16 @@
     clips.forEach(function (v) { o.observe(v); });
   })();
 
-  /* Recording Studio's pages */
-  (function () {
-    var root = document.getElementById("studio"); if (!root) return;
+  /* Tabs: Watch and Try it at the top, and Recording Studio's pages. Each panel is told when it opens or closes. */
+  ["show", "studio"].forEach(function (id) {
+    var root = document.getElementById(id); if (!root) return;
     var tabs = [].slice.call(root.querySelectorAll('[role="tab"]'));
     function show(t, focus) {
       tabs.forEach(function (x) {
-        var on = x === t;
+        var on = x === t, panel = document.getElementById(x.getAttribute("aria-controls")), was = !panel.hidden;
         x.setAttribute("aria-selected", String(on)); x.tabIndex = on ? 0 : -1;
-        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
+        panel.hidden = !on;
+        if (was !== on) panel.dispatchEvent(new Event(on ? "tabopen" : "tabclose"));
       });
       if (focus) t.focus();
     }
@@ -289,8 +302,9 @@
         if (n == null) return;
         e.preventDefault(); show(tabs[(n + tabs.length) % tabs.length], true);
       });
+      if (location.hash === "#" + t.getAttribute("aria-controls")) show(t);
     });
-  })();
+  });
 
   /* Clean Voice, drawn: speech in tall bars, room noise in the short ones between. */
   (function () {

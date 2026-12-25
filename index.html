@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RightShot: right-drag screenshot and screen recorder for Mac</title>
-<meta name="description" content="RightShot is a screenshot and screen recording app for Mac. Hold the right mouse button and drag to capture, mark it up and paste. Free, with optional Pro.">
+<title>RightShot: free screenshot app and screen recorder for Mac</title>
+<meta name="description" content="A free screenshot and screen recording app for Mac. Hold the right mouse button and drag to capture, mark it up and paste. No account. Pro is one payment.">
 <link rel="canonical" href="https://rightshot.edniroya.com/">
 <link rel="icon" type="image/png" href="assets/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/icon-256.png">
@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="RightShot">
 <meta property="og:locale" content="en_GB">
 <meta property="og:url" content="https://rightshot.edniroya.com/">
-<meta property="og:title" content="RightShot: right-drag screenshot and screen recorder for Mac">
+<meta property="og:title" content="RightShot: free screenshot app and screen recorder for Mac">
 <meta property="og:description" content="Hold the right mouse button and drag. That's a screenshot, already on your clipboard and ready to mark up.">
 <meta property="og:image" content="https://rightshot.edniroya.com/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -58,20 +58,34 @@
    "releaseNotes": "https://rightshot.edniroya.com/changelog.html",
    "image": "https://rightshot.edniroya.com/assets/og-image.png",
    "screenshot": [
-    "https://rightshot.edniroya.com/assets/shot-markup.jpg",
-    "https://rightshot.edniroya.com/assets/shot-menu.jpg",
-    "https://rightshot.edniroya.com/assets/shot-page.jpg",
-    "https://rightshot.edniroya.com/assets/shot-record.jpg",
-    "https://rightshot.edniroya.com/assets/shot-studio.jpg"
+    "https://rightshot.edniroya.com/assets/home/capture-marked.webp",
+    "https://rightshot.edniroya.com/assets/home/shelf.webp",
+    "https://rightshot.edniroya.com/assets/home/studio-zooms.webp",
+    "https://rightshot.edniroya.com/assets/home/studio-camera.webp",
+    "https://rightshot.edniroya.com/assets/home/studio-markup.webp",
+    "https://rightshot.edniroya.com/assets/home/studio-look.webp",
+    "https://rightshot.edniroya.com/assets/home/guide.webp"
    ],
+   "video": {
+    "@id": "https://rightshot.edniroya.com/#film"
+   },
    "featureList": [
     "Right-drag to capture an area",
     "Hold the right button for a capture menu",
     "Markup: boxes, circles, arrows, numbered steps, text, highlighter, magnifier, blur and redact",
     "Screen and browser tab recording with system audio and microphone",
     "Copy Text from anything on screen",
-    "A shelf of the last 30 captures",
-    "Pro: Recording Studio, camera bubble, Scrolling Capture, Save as GIF, Create Guide, Studio and Auto Redact"
+    "A shelf of the last 30 captures and recordings",
+    "Pro: Recording Studio, with zooms on clicks, smooth cursor movement, cut still moments and markup on video",
+    "Pro: Clean Voice, which takes out background noise",
+    "Pro: captions written on your Mac, kept in the video and as an .srt file",
+    "Pro: camera bubble",
+    "Pro: Scrolling Capture",
+    "Pro: Save as GIF",
+    "Pro: Create Guide, for step-by-step guides",
+    "Pro: Studio backgrounds and watermarks",
+    "Pro: Auto Redact in screenshots and recordings",
+    "Pro: search the text inside your captures"
    ],
    "offers": [
     {
@@ -103,6 +117,19 @@
      "url": "https://rightshot.edniroya.com/#pricing"
     }
    ],
+   "publisher": {
+    "@id": "https://rightshot.edniroya.com/#org"
+   }
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://rightshot.edniroya.com/#film",
+   "name": "The Right Button: the RightShot film",
+   "description": "How RightShot works on a Mac: click the right button for your Mac's menu, hold it for RightShot's menu, or drag for a screenshot. Then the shelf, recording and Auto Redact.",
+   "thumbnailUrl": "https://rightshot.edniroya.com/assets/film-poster.jpg",
+   "contentUrl": "https://rightshot.edniroya.com/assets/rightshot-film.mp4",
+   "uploadDate": "2026-12-01T10:53:12+09:00",
+   "duration": "PT1M10S",
    "publisher": {
     "@id": "https://rightshot.edniroya.com/#org"
    }
@@ -154,6 +181,46 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "The tool built into macOS starts with a keyboard shortcut, such as Shift-Command-4. RightShot starts from the right mouse button, so you capture without reaching for the keyboard, and the capture lands on your clipboard with the markup tools right under it. RightShot also has Copy Text, a shelf of your last 30 captures and a browser extension for whole web pages, plus, with Pro, Scrolling Capture, Recording Studio and Auto Redact."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I take a screenshot on a Mac with the right mouse button?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Install RightShot, then hold the right mouse button, drag over what you want and let go. The screenshot is copied to your clipboard, with markup tools under it, so you can paste it straight into an email, a chat or a document. For a window or the whole screen, hold the right button still for half a second and choose from the menu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I record my Mac's screen with sound for free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. RightShot records an area, a window, the whole screen or, with the browser extension, one browser tab. It's free, with system audio, your microphone or both. Sound is off until you turn it on in Settings, Recording. Recordings are saved as MP4 or MOV. Editing them in Recording Studio, with zooms, captions, Clean Voice and your camera, is part of RightShot Pro."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I copy text from a picture or a video on a Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hold the right button still, choose Copy Text from Area and drag over the words. RightShot reads them on your Mac and puts them on your clipboard as plain text. It works on anything you can see on screen, including pictures and paused videos, and it's free."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can RightShot take a scrolling screenshot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, with RightShot Pro. Choose Capture Scrolling Area, drag over a chat, a document or a list in any app and scroll, or let Auto-Scroll Area scroll for you. You get one tall picture. For a whole web page, the free browser extension does it in one step in Chrome, Brave or Edge."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it hide private details in a screenshot or recording?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Blur and redact are free on screenshots. Covering details in a recording is part of RightShot Pro, and so is Auto Redact. It finds faces, emails, phone, account and card numbers, passwords and dates of birth in either, and covers the kinds you tick. It can miss some, so check before you share."
      }
     },
     {
@@ -229,8 +296,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261225a">
-<link rel="stylesheet" href="assets/home.css?v=20261225a">
+<link rel="stylesheet" href="assets/site.css?v=20261225d">
+<link rel="stylesheet" href="assets/home.css?v=20261225d">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -290,45 +357,45 @@
       </div>
     </div>
 
-    <div class="hero-film" id="watch">
-    <div class="film" id="film">
-      <video id="filmVideo" src="assets/rightshot-film.mp4" poster="assets/film-poster.jpg" preload="none" playsinline aria-label="RightShot film, The Right Button: click for your Mac's menu, hold for RightShot's menu, drag for a screenshot, then the shelf, recording and Auto Redact."></video>
-      <button class="play" id="play" type="button"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span>Play film <small>1:10</small></button>
-      <button class="sound" id="sound" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="waves" d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="cross" d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sound on</span></button>
-    </div>
-    </div>
-  </div>
-
-  <section class="wrap" id="try">
-    <div class="sec-head">
-      <h2>One button,<br>three moves</h2>
-      <p>Press one below to watch it. With a mouse, try it on the page itself.</p>
-    </div>
-    <div class="lab" id="lab" role="group" aria-label="A demo of RightShot. Use the Click, Hold and Drag buttons below to play it.">
-      <div class="scene" id="scene">
-        <div class="win">
-          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>tideline.example</span></div>
-          <img src="assets/home/demo-page.webp" width="1800" height="1105" alt="A sample web page about coastal walks, with a small bar chart." draggable="false" loading="lazy">
+    <div class="show" id="show">
+      <div class="tabs" role="tablist" aria-label="See RightShot">
+        <button role="tab" id="hv-0" aria-controls="watch" aria-selected="true">Watch</button>
+        <button role="tab" id="hv-1" aria-controls="try" aria-selected="false" tabindex="-1">Try it</button>
+      </div>
+      <div role="tabpanel" id="watch" aria-labelledby="hv-0">
+        <div class="film" id="film">
+          <video id="filmVideo" src="assets/rightshot-film.mp4" poster="assets/film-poster.jpg" preload="none" playsinline aria-label="RightShot film, The Right Button: click for your Mac's menu, hold for RightShot's menu, drag for a screenshot, then the shelf, recording and Auto Redact."></video>
+          <button class="play" id="play" type="button"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span>Play film <small>1:10</small></button>
+          <button class="sound" id="sound" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="waves" d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="cross" d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sound on</span></button>
         </div>
       </div>
-      <div class="lab-layer" id="lab-layer"></div>
-      <div class="lab-foot">
-        <svg class="mouse" id="lab-mouse" viewBox="0 0 44 64" aria-hidden="true"><path class="m-body" d="M4 26C4 12 12 3 22 3s18 9 18 23v14c0 12-8 21-18 21S4 52 4 40z"/><path class="m-right" d="M23.5 4.6C32.6 5.5 38.5 13.5 38.5 25.5H23.5z"/><path class="m-line" d="M4.5 27h35M22 3.5V27"/><rect class="m-wheel" x="19.5" y="10" width="5" height="10" rx="2.5"/></svg>
-        <p id="lab-hint" aria-live="polite">Hold the right mouse button and drag over this page.</p>
+      <div role="tabpanel" id="try" aria-labelledby="hv-1" hidden>
+        <div class="lab" id="lab" role="group" aria-label="A demo of RightShot. Use the Click, Hold and Drag buttons below to play it.">
+          <div class="scene" id="scene">
+            <div class="win">
+              <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>tideline.example</span></div>
+              <img src="assets/home/demo-page.webp" width="1800" height="1105" alt="A sample web page about coastal walks, with a small bar chart." draggable="false" loading="lazy">
+            </div>
+          </div>
+          <div class="lab-layer" id="lab-layer"></div>
+          <div class="lab-foot">
+            <svg class="mouse" id="lab-mouse" viewBox="0 0 44 64" aria-hidden="true"><path class="m-body" d="M4 26C4 12 12 3 22 3s18 9 18 23v14c0 12-8 21-18 21S4 52 4 40z"/><path class="m-right" d="M23.5 4.6C32.6 5.5 38.5 13.5 38.5 25.5H23.5z"/><path class="m-line" d="M4.5 27h35M22 3.5V27"/><rect class="m-wheel" x="19.5" y="10" width="5" height="10" rx="2.5"/></svg>
+            <p id="lab-hint" aria-live="polite">Hold the right mouse button and drag over this page.</p>
+          </div>
+        </div>
+      </div>
+      <div class="gestures" role="group" aria-label="Play a gesture in the demo">
+        <button type="button" data-play="click" aria-pressed="false"><b>Click</b><span>Your Mac's normal menu, as always.</span></button>
+        <button type="button" data-play="hold" aria-pressed="false"><b>Hold</b><span>Every kind of capture, beside your pointer.</span></button>
+        <button type="button" data-play="drag" aria-pressed="false"><b>Drag</b><span>A screenshot, copied when you let go.</span></button>
       </div>
     </div>
-
-    <div class="gestures" role="group" aria-label="Play a gesture in the demo">
-      <button type="button" data-play="click" aria-pressed="false"><b>Click</b><span>Your Mac's normal menu, as always.</span></button>
-      <button type="button" data-play="hold" aria-pressed="false"><b>Hold</b><span>Every kind of capture, beside your pointer.</span></button>
-      <button type="button" data-play="drag" aria-pressed="false"><b>Drag</b><span>A screenshot, copied when you let go.</span></button>
-    </div>
-  </section>
+  </div>
 
   <section class="wrap" id="features">
     <div class="sec-head">
       <h2>Take it. Mark it.<br>Paste it.</h2>
-      <p>All of this is free, for as long as you use it, with no account.</p>
+      <p>Screenshots, markup, Copy Text and screen recording are free, for as long as you use them, with no account.</p>
     </div>
 
     <div class="grid">
@@ -395,7 +462,7 @@
   <section class="wrap" id="pro">
     <div class="sec-head">
       <h2>Recordings that look edited</h2>
-      <p><span class="tag solid">Recording Studio</span> Part of RightShot Pro. Try every Pro tool free for 14 days, then pay once.</p>
+      <p><span class="tag solid">Recording Studio</span> The video editor for your screen recordings, in RightShot Pro. Try every Pro tool free for 14 days, then pay once.</p>
     </div>
 
     <div class="studio" id="studio">
@@ -468,7 +535,7 @@
   <section class="wrap" id="share">
     <div class="sec-head">
       <h2>Finish it before you send it</h2>
-      <p>Also in RightShot Pro.</p>
+      <p>Auto Redact, scrolling screenshots and step-by-step guides, also in RightShot Pro.</p>
     </div>
     <div class="grid">
       <article class="card c7">
@@ -601,6 +668,26 @@
           <p>The tool built into macOS starts with a keyboard shortcut, such as Shift-Command-4. RightShot starts from the right mouse button, so you capture without reaching for the keyboard, and the capture lands on your clipboard with the markup tools right under it. RightShot also has Copy Text, a shelf of your last 30 captures and a browser extension for whole web pages, plus, with Pro, Scrolling Capture, Recording Studio and Auto Redact.</p>
         </details>
         <details>
+          <summary>How do I take a screenshot on a Mac with the right mouse button?</summary>
+          <p>Install RightShot, then hold the right mouse button, drag over what you want and let go. The screenshot is copied to your clipboard, with markup tools under it, so you can paste it straight into an email, a chat or a document. For a window or the whole screen, hold the right button still for half a second and choose from the menu.</p>
+        </details>
+        <details>
+          <summary>Can I record my Mac's screen with sound for free?</summary>
+          <p>Yes. RightShot records an area, a window, the whole screen or, with the browser extension, one browser tab. It's free, with system audio, your microphone or both. Sound is off until you turn it on in Settings, Recording. Recordings are saved as MP4 or MOV. Editing them in Recording Studio, with zooms, captions, Clean Voice and your camera, is part of RightShot Pro.</p>
+        </details>
+        <details>
+          <summary>How do I copy text from a picture or a video on a Mac?</summary>
+          <p>Hold the right button still, choose Copy Text from Area and drag over the words. RightShot reads them on your Mac and puts them on your clipboard as plain text. It works on anything you can see on screen, including pictures and paused videos, and it's free.</p>
+        </details>
+        <details>
+          <summary>Can RightShot take a scrolling screenshot?</summary>
+          <p>Yes, with RightShot Pro. Choose Capture Scrolling Area, drag over a chat, a document or a list in any app and scroll, or let Auto-Scroll Area scroll for you. You get one tall picture. For a whole web page, the free browser extension does it in one step in Chrome, Brave or Edge.</p>
+        </details>
+        <details>
+          <summary>Can it hide private details in a screenshot or recording?</summary>
+          <p>Yes. Blur and redact are free on screenshots. Covering details in a recording is part of RightShot Pro, and so is Auto Redact. It finds faces, emails, phone, account and card numbers, passwords and dates of birth in either, and covers the kinds you tick. It can miss some, so check before you share.</p>
+        </details>
+        <details>
           <summary>Which Macs does RightShot run on?</summary>
           <p>Any Mac with Apple silicon or an Intel processor, on macOS 26 or later. The browser extension works in Chrome, Brave and Edge on any computer.</p>
         </details>
@@ -650,7 +737,7 @@
     </nav>
   </div>
 </footer>
-<script src="assets/site.js?v=20261225a"></script>
-<script src="assets/home.js?v=20261225a"></script>
+<script src="assets/site.js?v=20261225d"></script>
+<script src="assets/home.js?v=20261225d"></script>
 </body>
 </html>
