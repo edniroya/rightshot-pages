@@ -296,8 +296,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=20261225b">
-<link rel="stylesheet" href="assets/home.css?v=20261225b">
+<link rel="stylesheet" href="assets/site.css?v=20261225d">
+<link rel="stylesheet" href="assets/home.css?v=20261225d">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -357,40 +357,40 @@
       </div>
     </div>
 
-    <div class="hero-film" id="watch">
-    <div class="film" id="film">
-      <video id="filmVideo" src="assets/rightshot-film.mp4" poster="assets/film-poster.jpg" preload="none" playsinline aria-label="RightShot film, The Right Button: click for your Mac's menu, hold for RightShot's menu, drag for a screenshot, then the shelf, recording and Auto Redact."></video>
-      <button class="play" id="play" type="button"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span>Play film <small>1:10</small></button>
-      <button class="sound" id="sound" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="waves" d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="cross" d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sound on</span></button>
-    </div>
-    </div>
-  </div>
-
-  <section class="wrap" id="try">
-    <div class="sec-head">
-      <h2>One button,<br>three moves</h2>
-      <p>Press one below to watch it. With a mouse, try it on the page itself.</p>
-    </div>
-    <div class="lab" id="lab" role="group" aria-label="A demo of RightShot. Use the Click, Hold and Drag buttons below to play it.">
-      <div class="scene" id="scene">
-        <div class="win">
-          <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>tideline.example</span></div>
-          <img src="assets/home/demo-page.webp" width="1800" height="1105" alt="A sample web page about coastal walks, with a small bar chart." draggable="false" loading="lazy">
+    <div class="show" id="show">
+      <div class="tabs" role="tablist" aria-label="See RightShot">
+        <button role="tab" id="hv-0" aria-controls="watch" aria-selected="true">Watch</button>
+        <button role="tab" id="hv-1" aria-controls="try" aria-selected="false" tabindex="-1">Try it</button>
+      </div>
+      <div role="tabpanel" id="watch" aria-labelledby="hv-0">
+        <div class="film" id="film">
+          <video id="filmVideo" src="assets/rightshot-film.mp4" poster="assets/film-poster.jpg" preload="none" playsinline aria-label="RightShot film, The Right Button: click for your Mac's menu, hold for RightShot's menu, drag for a screenshot, then the shelf, recording and Auto Redact."></video>
+          <button class="play" id="play" type="button"><span class="disc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span>Play film <small>1:10</small></button>
+          <button class="sound" id="sound" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" fill="currentColor"/><path class="waves" d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="cross" d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Sound on</span></button>
         </div>
       </div>
-      <div class="lab-layer" id="lab-layer"></div>
-      <div class="lab-foot">
-        <svg class="mouse" id="lab-mouse" viewBox="0 0 44 64" aria-hidden="true"><path class="m-body" d="M4 26C4 12 12 3 22 3s18 9 18 23v14c0 12-8 21-18 21S4 52 4 40z"/><path class="m-right" d="M23.5 4.6C32.6 5.5 38.5 13.5 38.5 25.5H23.5z"/><path class="m-line" d="M4.5 27h35M22 3.5V27"/><rect class="m-wheel" x="19.5" y="10" width="5" height="10" rx="2.5"/></svg>
-        <p id="lab-hint" aria-live="polite">Hold the right mouse button and drag over this page.</p>
+      <div role="tabpanel" id="try" aria-labelledby="hv-1" hidden>
+        <div class="lab" id="lab" role="group" aria-label="A demo of RightShot. Use the Click, Hold and Drag buttons below to play it.">
+          <div class="scene" id="scene">
+            <div class="win">
+              <div class="win-bar" aria-hidden="true"><i></i><i></i><i></i><span>tideline.example</span></div>
+              <img src="assets/home/demo-page.webp" width="1800" height="1105" alt="A sample web page about coastal walks, with a small bar chart." draggable="false" loading="lazy">
+            </div>
+          </div>
+          <div class="lab-layer" id="lab-layer"></div>
+          <div class="lab-foot">
+            <svg class="mouse" id="lab-mouse" viewBox="0 0 44 64" aria-hidden="true"><path class="m-body" d="M4 26C4 12 12 3 22 3s18 9 18 23v14c0 12-8 21-18 21S4 52 4 40z"/><path class="m-right" d="M23.5 4.6C32.6 5.5 38.5 13.5 38.5 25.5H23.5z"/><path class="m-line" d="M4.5 27h35M22 3.5V27"/><rect class="m-wheel" x="19.5" y="10" width="5" height="10" rx="2.5"/></svg>
+            <p id="lab-hint" aria-live="polite">Hold the right mouse button and drag over this page.</p>
+          </div>
+        </div>
+      </div>
+      <div class="gestures" role="group" aria-label="Play a gesture in the demo">
+        <button type="button" data-play="click" aria-pressed="false"><b>Click</b><span>Your Mac's normal menu, as always.</span></button>
+        <button type="button" data-play="hold" aria-pressed="false"><b>Hold</b><span>Every kind of capture, beside your pointer.</span></button>
+        <button type="button" data-play="drag" aria-pressed="false"><b>Drag</b><span>A screenshot, copied when you let go.</span></button>
       </div>
     </div>
-
-    <div class="gestures" role="group" aria-label="Play a gesture in the demo">
-      <button type="button" data-play="click" aria-pressed="false"><b>Click</b><span>Your Mac's normal menu, as always.</span></button>
-      <button type="button" data-play="hold" aria-pressed="false"><b>Hold</b><span>Every kind of capture, beside your pointer.</span></button>
-      <button type="button" data-play="drag" aria-pressed="false"><b>Drag</b><span>A screenshot, copied when you let go.</span></button>
-    </div>
-  </section>
+  </div>
 
   <section class="wrap" id="features">
     <div class="sec-head">
@@ -737,7 +737,7 @@
     </nav>
   </div>
 </footer>
-<script src="assets/site.js?v=20261225b"></script>
-<script src="assets/home.js?v=20261225b"></script>
+<script src="assets/site.js?v=20261225d"></script>
+<script src="assets/home.js?v=20261225d"></script>
 </body>
 </html>

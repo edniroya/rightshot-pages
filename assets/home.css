@@ -18,16 +18,21 @@
 .graphite { background: var(--graphite); }
 
 /* Hero */
-.hero { padding-top: 56px; }
+.hero { padding-top: 36px; }
 .hero-top { display: grid; grid-template-columns: 1.25fr 1fr; gap: 32px 64px; align-items: end; }
 .hero h1 { margin: 0; font-weight: 500; font-size: clamp(50px, 7.6vw, 100px); line-height: .92; letter-spacing: -.05em; }
 .hero .lede { margin: 0; font-size: 16px; line-height: 1.55; color: var(--muted); }
 .hero .lede b { font-weight: 500; color: var(--ink); }
 .hero .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 
-/* The demo */
-.hero-film { margin-top: 42px; }
-.lab { position: relative; border-radius: var(--r); overflow: hidden; aspect-ratio: 16 / 9.4; background: var(--stage); user-select: none; -webkit-user-select: none; cursor: crosshair; container-type: inline-size; }
+/* The film and the demo share one frame, with a tab each. */
+.show { margin-top: 24px; }
+.show .tabs { margin-bottom: 10px; }
+.show .tabs button[aria-selected="false"] { background: var(--card); }
+.show .tabs button[aria-selected="false"]:hover { background: var(--card-2); }
+#try { scroll-margin-top: 130px; }
+@media (max-height: 600px) { #try { scroll-margin-top: 76px; } }
+.lab { position: relative; border-radius: var(--r); overflow: hidden; aspect-ratio: 16 / 9; background: var(--stage); user-select: none; -webkit-user-select: none; cursor: crosshair; container-type: inline-size; }
 .scene { position: absolute; inset: 0; background: var(--stage); }
 .win { position: absolute; left: 11%; right: 11%; top: 6%; border-radius: var(--r); overflow: hidden; background: #fff; box-shadow: var(--lift); }
 .win img { width: 100%; height: auto; pointer-events: none; }
@@ -131,6 +136,7 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
 .tabs { display: flex; gap: 4px; margin-bottom: 14px; overflow-x: auto; scrollbar-width: none; }
 .tabs button { flex: none; height: 36px; padding: 0 15px; border: 0; border-radius: var(--r); background: none; color: var(--ink-2); font: 500 14px/1 var(--font); cursor: pointer; }
 .tabs button:hover { background: var(--card); }
+.tabs button:focus-visible { outline-offset: -2px; }
 .tabs button[aria-selected="true"] { background: #e4e6fa; color: #353cae; }
 .desk { background: var(--stage); padding: 28px 14% 0; border-radius: var(--r); overflow: hidden; aspect-ratio: 16 / 7.9; }
 .desk img { width: 100%; height: auto; border-radius: var(--r); box-shadow: var(--lift); }
@@ -230,13 +236,13 @@ kbd { display: inline-grid; place-items: center; min-width: 26px; height: 26px; 
   .desk { padding: 24px 24px 0; aspect-ratio: 16 / 9.4; }
 }
 @media (max-width: 760px) {
-  .hero { padding-top: 40px; }
+  .hero { padding-top: 32px; }
   .hero-top, .sec-head, .stay { grid-template-columns: 1fr; }
   .lab { border-radius: var(--r); width: 100%; aspect-ratio: 4 / 4.7; min-height: 392px; }
   .win { left: 5%; right: auto; width: 150%; top: 5%; }
   .lab-foot { left: 10px; bottom: 10px; }
   .gestures { gap: 0 14px; } .gestures b { font-size: 18px; } .gestures span { font-size: 13px; line-height: 1.4; margin-top: 2px; }
-  .home section.wrap { margin-top: 84px; } .hero-film { margin-top: 36px; }
+  .home section.wrap { margin-top: 84px; } .show { margin-top: 28px; }
   .sec-head { margin-bottom: 26px; }
   .grid { gap: 12px; } .c4 { grid-column: span 12; }
   #share .c7 .pic { height: 176px; } #share .c7 video { width: 100%; }
